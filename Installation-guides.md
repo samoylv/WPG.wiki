@@ -1,10 +1,10 @@
 # On exflwgs0x servers
 
-1. Select the direcotry were you WPG will located
+1. Select the directory where WPG will be located
 ``` sh
 cd <your_working_directory>
 ```
-1. Download and build library
+1. Download and build the library
 ``` sh
 #Init karabo
 export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
@@ -18,7 +18,7 @@ unzip develop.zip
 #Change the directory
 cd WPG-develop
 
-# Build library. This will download and build FFTW2 and SRW
+# Build the library. This will download and build FFTW2 and SRW
 make all
 ```
 
@@ -27,14 +27,14 @@ make all
 cd samples
 ipython notebook --pylab=inline --no-browser --ip='*' --port=YOUR_UNIQUE_PORT_NUMBER
 ```
-1. Open your local browser in
+1. Open your local browser with the following web address: 
 ``` url
-http://exflwgs03:YOUR_UNIQUE_PORT_NUMBER
+http://exflwgs0x:YOUR_UNIQUE_PORT_NUMBER
 ```
 
 # On ubuntu workstation
 
-1. Select the direcotry were you WPG will located
+1. Select the directory were you WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -94,7 +94,7 @@ ipython notebook --pylab=inline --no-browser
 1. Open your browser in [[http://127.0.0.1:8888]]
 
 
-# MacOS
+# Mac OS X
 1. Install dependencies. You should have XCode installed.  
 ```
 # For numpy and hdf5
@@ -106,12 +106,12 @@ sudo port install py27-tornado py27-zmq py27-nose py27-jinja2 py27-sphinx py27-p
 # For wget automatic downloading
 sudo port install wget
 
-# For security certificats on github
+# For security certificates on github
 sudo port install curl-ca-bundle
 echo CA_CERTIFICATE=/opt/local/share/curl/curl-ca-bundle.crt >> ~/.wgetrc
 
 ```
-1. Select the direcotry were you WPG will located
+1. Select the directory were you WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -137,7 +137,7 @@ ipython notebook --pylab=inline --no-browser
 ```
 1. Open your browser in [[http://127.0.0.1:8888]]
 
-# For visualisation and browsing HDF5 files.
+# For visualization and browsing HDF5 files.
 
 Please download HDFVeiw tool from [[http://www.hdfgroup.org/hdf-java-html/hdfview/]]  
 
