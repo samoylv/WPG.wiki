@@ -66,7 +66,7 @@ http://127.0.0.1:8888
 # On ubuntu laptop
 1. Install dependencies  
 ```
-sudo add-apt-repository ppa:jtaylor/ipython
+sudo add-apt-repository -y ppa:jtaylor/ipython
 sudo apt-get update
 sudo apt-get install -y build-essential python-dev unzip python-numpy python-matplotlib python-pip python-h5py ipython-notebook
 ```
