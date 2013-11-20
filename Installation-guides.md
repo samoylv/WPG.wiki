@@ -67,7 +67,7 @@ sudo add-apt-repository -y ppa:jtaylor/ipython
 sudo apt-get update
 sudo apt-get install -y build-essential python-dev unzip python-numpy python-matplotlib python-pip python-h5py ipython-notebook
 ```
-1. Select the direcotry were you WPG will located
+1. Select the directory where WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -141,5 +141,5 @@ ipython notebook --pylab=inline --no-browser
 
 Please download HDFVeiw tool from [[http://www.hdfgroup.org/hdf-java-html/hdfview/]]  
 
-# If you have SRW
+# If you have SRW already installed
 Just copy `srwlib.py`, `uti_plot.py` and `srwlpy.so` in 'wpg' folder 
