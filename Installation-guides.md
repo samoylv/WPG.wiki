@@ -1,45 +1,36 @@
 # On server
 
-0. Select were you want to work
-
-1. Init karabo
-```sh
+1. Select were you want to work
+``` sh
+cd <your_working_directory>
+```
+1. Download and build library
+``` sh
+#Init karabo
 export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
-```
 
-2. Download WPG-package
-```sh
+#Download WPG-package
 wget http://github.com/samoylv/WPG/archive/develop.zip
-```
 
-3. Extract package
-```sh
+#Extract package
 unzip develop.zip
-```
 
-4. Change the directory
-```sh
+#Change the directory
 cd WPG-develop
+
+# Build library. This will download and build FFTW2 and SRW
+make all
 ```
 
-5. Build library. This will download and build FFTW2 and SRW
-```sh
-cd WPG-develop
-```
-
-6. Run web interface (ON YOUR UNIQUE PORT). YOUR_UNIQE_PROT should be >1024
-
-```sh
+1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
+``` sh
 cd samples
-ipython notebook --pylab=inline --no-browser --ip='*' --port=YOUR_UNIQE_PROT
+ipython notebook --pylab=inline --no-browser --ip='*' --port=YOUR_UNIQUE_PORT_NUMBER
 ```
-
-7. Open your local browser in
-
+1. Open your local browser in
+``` url
+http://exflwgs03:YOUR_UNIQUE_PORT_NUMBER
 ```
-http://exflwgs03:YOUR_UNIQE_PROT
-```
-
 
 # On ubuntu workstation
 
