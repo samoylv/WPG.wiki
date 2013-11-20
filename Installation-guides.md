@@ -53,15 +53,12 @@ cd WPG-develop
 make all
 ```
 
-1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
+1. Run web interface.
 ``` sh
 cd samples
 ipython notebook --pylab=inline --no-browser
 ```
-1. Open your local browser in
-``` url
-http://127.0.0.1:8888
-```
+1. Open your browser in [[http://127.0.0.1:8888]]
 
 # On ubuntu laptop
 1. Install dependencies  
@@ -89,15 +86,13 @@ cd WPG-develop
 make all
 ```
 
-1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
+1. Run web interface.
 ``` sh
 cd samples
 ipython notebook --pylab=inline --no-browser
 ```
-1. Open your local browser in
-``` url
-http://127.0.0.1:8888
-```
+1. Open your browser in [[http://127.0.0.1:8888]]
+
 
 # MacOS
 1. Install dependencies. You should have XCode installed.  
@@ -135,15 +130,13 @@ cd WPG-develop
 make all
 ```
 
-1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
+1. Run web interface.
 ``` sh
 cd samples
 ipython notebook --pylab=inline --no-browser
 ```
-1. Open your local browser in
-``` url
-http://127.0.0.1:8888
-```
+1. Open your browser in [[http://127.0.0.1:8888]]
+
 # For visualisation and browsing HDF5 files.
 
 Please download HDFVeiw tool from [[http://www.hdfgroup.org/hdf-java-html/hdfview/]]  
