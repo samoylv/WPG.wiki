@@ -1,6 +1,6 @@
 # On exflwgs0x servers
 
-1. Select were you want to work
+1. Select the direcotry were you WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -34,7 +34,7 @@ http://exflwgs03:YOUR_UNIQUE_PORT_NUMBER
 
 # On ubuntu workstation
 
-1. Select were you want to work
+1. Select the direcotry were you WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -70,7 +70,7 @@ sudo add-apt-repository -y ppa:jtaylor/ipython
 sudo apt-get update
 sudo apt-get install -y build-essential python-dev unzip python-numpy python-matplotlib python-pip python-h5py ipython-notebook
 ```
-1. Select were you want to work
+1. Select the direcotry were you WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -112,11 +112,11 @@ sudo port install py27-tornado py27-zmq py27-nose py27-jinja2 py27-sphinx py27-p
 sudo port install wget
 
 # For security certificats on github
-sudo port install
+sudo port install curl-ca-bundle
 echo CA_CERTIFICATE=/opt/local/share/curl/curl-ca-bundle.crt >> ~/.wgetrc
 
 ```
-1. Select were you want to work
+1. Select the direcotry were you WPG will located
 ``` sh
 cd <your_working_directory>
 ```
@@ -144,6 +144,9 @@ ipython notebook --pylab=inline --no-browser
 ``` url
 http://127.0.0.1:8888
 ```
+# For visualisation and browsing HDF5 files.
+
+Please download HDFVeiw tool from [[http://www.hdfgroup.org/hdf-java-html/hdfview/]]  
 
 # If you have SRW
 Just copy srwlib.py, uti_plot.py and srwlpy.so in 'wpg' folder 
