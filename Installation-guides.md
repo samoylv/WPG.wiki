@@ -99,6 +99,51 @@ ipython notebook --pylab=inline --no-browser
 http://127.0.0.1:8888
 ```
 
+# MacOS
+1. Install dependencies. You should have XCode installed.  
+```
+# For numpy and hdf5
+sudo port install py27-numpy py27-h5py py27-matplotlib
 
-# if you have SRW
+# For ipython notebook:
+sudo port install py27-tornado py27-zmq py27-nose py27-jinja2 py27-sphinx py27-pygments py27-readline py27-ipython 
+
+# For wget automatic downloading
+sudo port install wget
+
+# For security certificats on github
+sudo port install
+echo CA_CERTIFICATE=/opt/local/share/curl/curl-ca-bundle.crt >> ~/.wgetrc
+
+```
+1. Select were you want to work
+``` sh
+cd <your_working_directory>
+```
+1. Download and build library
+``` sh
+#Download WPG-package
+wget http://github.com/samoylv/WPG/archive/develop.zip
+
+#Extract package
+unzip develop.zip
+
+#Change the directory
+cd WPG-develop
+
+# Build library. This will download and build FFTW2 and SRW
+make all
+```
+
+1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
+``` sh
+cd samples
+ipython notebook --pylab=inline --no-browser
+```
+1. Open your local browser in
+``` url
+http://127.0.0.1:8888
+```
+
+# If you have SRW
 Just copy srwlib.py, uti_plot.py and srwlpy.so in 'wpg' folder 
