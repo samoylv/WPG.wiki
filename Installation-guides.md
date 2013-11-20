@@ -149,4 +149,4 @@ http://127.0.0.1:8888
 Please download HDFVeiw tool from [[http://www.hdfgroup.org/hdf-java-html/hdfview/]]  
 
 # If you have SRW
-Just copy srwlib.py, uti_plot.py and srwlpy.so in 'wpg' folder 
+Just copy `srwlib.py`, `uti_plot.py` and `srwlpy.so` in 'wpg' folder 
