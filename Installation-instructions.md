@@ -27,9 +27,7 @@ cd WPG-develop
 cd WPG-develop
 ```
 
-6. Run web interface (ON YOUR UNIQUE PORT)
-
-YOUR_UNIQE_PROT should be >1024
+6. Run web interface (ON YOUR UNIQUE PORT). YOUR_UNIQE_PROT should be >1024
 
 ```sh
 cd samples
@@ -37,6 +35,7 @@ ipython notebook --pylab=inline --no-browser --ip='*' --port=YOUR_UNIQE_PROT
 ```
 
 7. Open your local browser in
+
 ```
 http://exflwgs03:YOUR_UNIQE_PROT
 ```
