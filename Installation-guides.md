@@ -5,7 +5,7 @@
 cd <your_working_directory>
 ```
 1. Download and build library
-``` sh
+```sh
 #Init karabo
 export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
 
