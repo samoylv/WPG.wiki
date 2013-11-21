@@ -95,7 +95,7 @@ ipython notebook --pylab=inline --no-browser
 
 
 # Mac OS X
-1. Install dependencies. You should have XCode installed.  
+1. Install dependencies. You should have XCode and [MacPorts](http://www.macports.org/install.php) installed.  
 ```
 # For numpy and hdf5
 sudo port install py27-numpy py27-h5py py27-matplotlib
