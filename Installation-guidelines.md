@@ -25,11 +25,11 @@ make all
 1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
 ``` sh
 cd samples
-ipython notebook --pylab=inline --no-browser --ip='*' --port=YOUR_UNIQUE_PORT_NUMBER
+ipython notebook --pylab=inline --no-browser --port=YOUR_UNIQUE_PORT_NUMBER
 ```
 1. Open your local browser with the following web address: 
 ``` url
-http://<server_name>:YOUR_UNIQUE_PORT_NUMBER
+http://127.0.0.1:YOUR_UNIQUE_PORT_NUMBER
 ```
 
 # On ubuntu workstation
@@ -56,7 +56,7 @@ make all
 1. Run web interface.
 ``` sh
 cd samples
-ipython notebook --pylab=inline --no-browser
+ipython notebook --pylab=inline
 ```
 1. Open your browser in [[http://127.0.0.1:8888]]
 
@@ -89,7 +89,7 @@ make all
 1. Run web interface.
 ``` sh
 cd samples
-ipython notebook --pylab=inline --no-browser
+ipython notebook --pylab=inline
 ```
 1. Open your browser in [[http://127.0.0.1:8888]]
 
@@ -133,7 +133,7 @@ make all
 1. Run web interface.
 ``` sh
 cd samples
-ipython notebook --pylab=inline --no-browser
+ipython notebook --pylab=inline
 ```
 1. Open your browser in [[http://127.0.0.1:8888]]
 
