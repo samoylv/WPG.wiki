@@ -32,6 +32,10 @@ ipython notebook --pylab=inline --no-browser --port=YOUR_UNIQUE_PORT_NUMBER
 #If you have Linux or MacOS X on your laptop open your local terminal and type
 ssh -l <you_server_user_name> -f -N <server_name, ex. exflwgs03>  -LYOUR_UNIQUE_PORT_NUMBER:localhost:YOUR_UNIQUE_PORT_NUMBER
 ```
+```
+On windows you can use putty and setup ssh tunel in the following way:[[putty.pdf]]
+```
+
 1. Open your local browser with the following web address: 
 ``` url
 http://localhost:YOUR_UNIQUE_PORT_NUMBER
