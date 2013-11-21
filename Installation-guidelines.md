@@ -1,4 +1,4 @@
-# On exflwgs0x servers
+# On xfel servers
 
 1. Select the directory where WPG will be located
 ``` sh
@@ -6,7 +6,7 @@ cd <your_working_directory>
 ```
 1. Download and build the library
 ``` sh
-#Init karabo
+#Export path to karabo environment  
 export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
 
 #Download WPG-package
@@ -29,7 +29,7 @@ ipython notebook --pylab=inline --no-browser --ip='*' --port=YOUR_UNIQUE_PORT_NU
 ```
 1. Open your local browser with the following web address: 
 ``` url
-http://exflwgs0x:YOUR_UNIQUE_PORT_NUMBER
+http://<server_name>:YOUR_UNIQUE_PORT_NUMBER
 ```
 
 # On ubuntu workstation
