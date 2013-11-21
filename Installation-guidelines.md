@@ -2,7 +2,7 @@
 
 1. Select the directory where WPG will be located
 ``` sh
-cd <your_working_directory>
+cd  /diskmnt/a/<username>/<your_work_directory> or similar
 ```
 1. Download and build the library
 ``` sh
@@ -27,9 +27,14 @@ make all
 cd samples
 ipython notebook --pylab=inline --no-browser --port=YOUR_UNIQUE_PORT_NUMBER
 ```
+1. Build ssh tunnel to xfel server.
+```
+#If you have Linux or MacOS X on your laptop open your local terminal and type
+ssh -l <you_server_user_name> -f -N <server_name, ex. exflwgs03>  -LYOUR_UNIQUE_PORT_NUMBER:localhost:YOUR_UNIQUE_PORT_NUMBER
+```
 1. Open your local browser with the following web address: 
 ``` url
-http://127.0.0.1:YOUR_UNIQUE_PORT_NUMBER
+http://localhost:YOUR_UNIQUE_PORT_NUMBER
 ```
 
 # On ubuntu workstation
@@ -58,7 +63,7 @@ make all
 cd samples
 ipython notebook --pylab=inline
 ```
-1. Open your browser in [[http://127.0.0.1:8888]]
+1. If web page not pop up automatically, open your browser in [[http://localhost:8888]]
 
 # On ubuntu laptop
 1. Install dependencies  
@@ -91,7 +96,7 @@ make all
 cd samples
 ipython notebook --pylab=inline
 ```
-1. Open your browser in [[http://127.0.0.1:8888]]
+1. If web page not pop up automatically, open your browser in [[http://localhost:8888]]
 
 
 # Mac OS X
@@ -135,7 +140,7 @@ make all
 cd samples
 ipython notebook --pylab=inline
 ```
-1. Open your browser in [[http://127.0.0.1:8888]]
+1. If web page not pop up automatically, open your browser in [[http://localhost:8888]]
 
 # For visualization and browsing HDF5 files.
 
