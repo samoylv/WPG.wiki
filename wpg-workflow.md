@@ -1,6 +1,6 @@
 # About 
 
-This is a shell for wave front propagation part of [SRW library](https://github.com/ochubar/SRW).
+This is an interactive framework for wave front propagation part of [SRW library](https://github.com/ochubar/SRW).
 
 # Getting Started
 
