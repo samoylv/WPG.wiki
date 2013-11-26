@@ -13,13 +13,13 @@ cd <your_working_directory>
 1. Download and build library
 ``` sh
 #Download WPG-package
-wget http://github.com/samoylv/WPG/archive/develop.zip
+wget http://github.com/samoylv/WPG/archive/master.zip
 
 #Extract package
-unzip develop.zip
+unzip master.zip
 
 #Change the directory
-cd WPG-develop
+cd WPG-master
 
 # Build library. This will download and build FFTW2 and SRW
 make all
@@ -57,13 +57,13 @@ cd <your_working_directory>
 1. Download and build library
 ``` sh
 #Download WPG-package
-wget http://github.com/samoylv/WPG/archive/develop.zip
+wget http://github.com/samoylv/WPG/archive/master.zip
 
 #Extract package
-unzip develop.zip
+unzip master.zip
 
 #Change the directory
-cd WPG-develop
+cd WPG-master
 
 # Build library. This will download and build FFTW2 and SRW
 make all
@@ -88,13 +88,13 @@ cd  /diskmnt/a/<username>/<your_work_directory> or similar
 export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
 
 #Download WPG-package
-wget http://github.com/samoylv/WPG/archive/develop.zip
+wget http://github.com/samoylv/WPG/archive/master.zip
 
 #Extract package
-unzip develop.zip
+unzip master.zip
 
 #Change the directory
-cd WPG-develop
+cd WPG-master
 
 # Build the library. This will download and build FFTW2 and SRW
 make all
@@ -127,13 +127,13 @@ cd <your_working_directory>
 1. Download and build library
 ``` sh
 #Download WPG-package
-wget http://github.com/samoylv/WPG/archive/develop.zip
+wget http://github.com/samoylv/WPG/archive/master.zip
 
 #Extract package
-unzip develop.zip
+unzip master.zip
 
 #Change the directory
-cd WPG-develop
+cd WPG-master
 
 # Build library. This will download and build FFTW2 and SRW
 make all
