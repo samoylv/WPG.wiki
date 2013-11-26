@@ -3,7 +3,7 @@
 ```
 sudo add-apt-repository -y ppa:jtaylor/ipython
 sudo apt-get update
-sudo apt-get install -y build-essential python-dev unzip python-numpy python-matplotlib python-pip python-h5py ipython-notebook
+sudo apt-get install -y build-essential python-dev unzip python-numpy python-matplotlib python-pip python-scipy python-h5py ipython-notebook
 ```
 1. Select the directory where WPG will located
 ``` sh
@@ -39,7 +39,7 @@ ipython notebook --pylab=inline
 sudo port install py27-numpy py27-h5py py27-matplotlib
 
 # For ipython notebook:
-sudo port install py27-tornado py27-zmq py27-nose py27-jinja2 py27-sphinx py27-pygments py27-readline py27-ipython 
+sudo port install py27-tornado py27-zmq py27-nose py27-jinja2 py27-sphinx py27-pygments py27-readline py27-ipython py27-scipy
 
 # For wget automatic downloading
 sudo port install wget
