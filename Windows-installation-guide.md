@@ -1,6 +1,6 @@
 # How to install WGP on MS Windows.
 
-1. You should have installed python2.7 with modules numpy, matplotlib, h5py and ipython. If havn't this modules you can download [free python bundle with preinstalled pacages](http://continuum.io/downloads) 
+1. You should have installed python2.7 with modules numpy, matplotlib, h5py and ipython. If havn't this modules you can download [free python bundle with preinstalled packages](http://continuum.io/downloads) 
 
 1. Download [WPG package](https://github.com/samoylv/WPG/archive/master.zip) and unpack it.
 
