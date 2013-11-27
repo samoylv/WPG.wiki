@@ -6,8 +6,7 @@
 
 1. Download [SRW library](https://github.com/ochubar/SRW/archive/master.zip) and unpack it in any folder.
 
-1. Copy some files from SRW folder to WPG folder:
-	
+1. Copy some files from SRW folder to WPG folder:	
 	* SRW-master/env/work/srw_python/uti_plot.py to WGP/wpg
 	* SRW-master/env/work/srw_python/srwlib.py to WGP/wpg
 	* SRW-master/env/work/srw_python/lib/srwlpy2_x64.pyd to WGP/wpg and rename it to srwlpy.pyd
