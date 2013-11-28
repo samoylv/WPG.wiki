@@ -59,7 +59,7 @@ def phase_cut(wf, axis, polarization, x0=None, x1=None):
 
 Usage example
 ```python
-x,y = intensity_cut(wf_out,'x','v', x0=-0.0005, x1=0.001)
+x,y = intensity_cut(wf_out, axis='x', polarization='v', x0=-0.0005, x1=0.001)
 plt.plot(x,y)
 plt.grid(True)
 ```
