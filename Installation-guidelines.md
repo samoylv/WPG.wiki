@@ -100,7 +100,7 @@ cd WPG-master
 make all
 ```
 
-1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024
+1. Run web interface (ON YOUR_UNIQUE_PORT_NUMBER). YOUR_UNIQUE_PORT_NUMBER should be >1024. And this is fixed number during all installation process. 
 ``` sh
 cd samples
 ipython notebook --pylab=inline --no-browser --port=YOUR_UNIQUE_PORT_NUMBER
