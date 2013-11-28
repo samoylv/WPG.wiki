@@ -105,7 +105,7 @@ make all
 cd samples
 ipython notebook --pylab=inline --no-browser --port=YOUR_UNIQUE_PORT_NUMBER
 ```
-1. Build ssh tunnel to xfel server.
+1. **Please to you LOCAL terminal**. Build ssh tunnel to xfel server.
 ```
 #If you have Linux or MacOS X on your laptop open your local terminal and type
 ssh -l <you_server_user_name> -f -N <server_name, ex. exflwgs03>  -LYOUR_UNIQUE_PORT_NUMBER:localhost:YOUR_UNIQUE_PORT_NUMBER
