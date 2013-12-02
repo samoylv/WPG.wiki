@@ -108,7 +108,7 @@ ipython notebook --pylab=inline --no-browser --port=YOUR_UNIQUE_PORT_NUMBER
 1. Setup ssh tunnel to the server. **Please use another LOCAL terminal!** 
 ```
 #If you have Linux or Mac OS X local machine, use the following command
-ssh -l <you_server_user_name> -f -N <server_name, ex. exflwgs03>  -LYOUR_UNIQUE_PORT_NUMBER:localhost:YOUR_UNIQUE_PORT_NUMBER
+ssh -l <your_account> -f -N <server_name>  -LYOUR_UNIQUE_PORT_NUMBER:localhost:YOUR_UNIQUE_PORT_NUMBER
 ```
 On Windows you can use putty and setup ssh tunnel in the following way: [putty.pdf](https://github.com/samoylv/WPG/wiki/putty.pdf)
 
