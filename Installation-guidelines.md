@@ -88,7 +88,7 @@ cd  /diskmnt/a/<username>/<your_work_directory> or similar
 export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
 
 #Download WPG-package
-wget http://github.com/samoylv/WPG/archive/master.zip
+wget http://github.com/samoylv/WPG/archive/master.zip -O master.zip
 
 #Extract package
 unzip master.zip
