@@ -4,10 +4,10 @@ import numpy
 
 def _resample(wf, axis, data, x0, x1):
     if axis.lower()=='x':
-        y = data[data.shape[1]/2,:]
+        y = data[data.shape[0]/2,:]
         x = numpy.linspace(wf.params.Mesh.xMin, wf.params.Mesh.xMax, y.shape[0])
     elif axis.lower()=='y':
-        y = data[:,data.shape[0]/2]
+        y = data[:,data.shape[1]/2]
         x = numpy.linspace(wf.params.Mesh.yMin, wf.params.Mesh.yMax, y.shape[0])
     else:
         raise ValueError(
