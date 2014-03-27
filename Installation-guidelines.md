@@ -92,7 +92,8 @@ cd  /diskmnt/a/<username>/<your_work_directory> or similar
 * Download and build the library
 ``` sh
 #Export path to karabo environment  
-export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
+#export PATH=/afs/desy.de/group/exfel/software/karabo/extern/bin:$PATH
+export PATH=/afs/desy.de/group/exfel/software/karabo-trunk/extern/bin:$PATH
 
 #Download WPG-package
 wget http://github.com/samoylv/WPG/archive/master.zip -O master.zip
