@@ -1,1 +1,0 @@
-[SPECTRA Manual](http://www.lepp.cornell.edu/~dcs/manuals/spectra_reference.pdf)
