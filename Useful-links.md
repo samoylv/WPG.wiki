@@ -1,4 +1,4 @@
-## Here is presentation of IPython creator on PyData 2014 conference.
+## Fernando Perez (author of IPython) presentation on PyData 2014
 
 https://www.youtube.com/watch?v=XFw1JVXKJss
 
