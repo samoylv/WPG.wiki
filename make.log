@@ -1,0 +1,1990 @@
+cd build; make srw
+mkdir -p /Users/lsamoylv/WPG/build/tmp
+cd /Users/lsamoylv/WPG/build/sources; wget -nc http://www.fftw.org/fftw-2.1.5.tar.gz
+tar xzvf /Users/lsamoylv/WPG/build/sources/fftw-2.1.5.tar.gz --directory=/Users/lsamoylv/WPG/build/tmp
+cd /Users/lsamoylv/WPG/build/tmp/fftw-2.1.5; ./configure  --prefix=/Users/lsamoylv/WPG/build --with-pic --enable-float; make clean; make -j ;make install;
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+checking for gawk... no
+checking for mawk... no
+checking for nawk... no
+checking for awk... awk
+checking whether make sets $(MAKE)... yes
+checking type prefix for installed files... (none)
+checking for vendor's cc to be used instead of gcc... checking for cc... cc
+checking for C compiler default output... a.out
+checking whether the C compiler works... yes
+checking whether we are cross compiling... no
+checking for suffix of executables... 
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether cc accepts -g... yes
+checking for cc option to accept ANSI C... none needed
+checking for style of include used by make... GNU
+checking dependency style of cc... gcc3
+checking whether we are using gcc 2.90 or later... yes
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether make sets $(MAKE)... (cached) yes
+checking for ranlib... ranlib
+checking whether ln -s works... yes
+checking build system type... i686-apple-darwin13.4.0
+checking host system type... i686-apple-darwin13.4.0
+checking for ld used by GCC... /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld
+checking if the linker (/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld) is GNU ld... no
+checking for /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld option to reload object files... -r
+checking for BSD-compatible nm... /opt/local/bin/nm
+checking for a sed that does not truncate output... /usr/bin/sed
+checking how to recognise dependent libraries... file_magic Mach-O dynamically linked shared library
+checking command to parse /opt/local/bin/nm output... ok
+checking how to run the C preprocessor... cc -E
+checking for egrep... grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking dlfcn.h usability... yes
+checking dlfcn.h presence... yes
+checking for dlfcn.h... yes
+checking for ranlib... (cached) ranlib
+checking for strip... strip
+checking for objdir... .libs
+checking for cc option to produce PIC... -fno-common
+checking if cc PIC flag -fno-common works... yes
+checking if cc static flag -static works... no
+checking if cc supports -c -o file.o... yes
+checking if cc supports -c -o file.lo... yes
+checking if cc supports -fno-rtti -fno-exceptions... yes
+checking whether the linker (/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld) supports shared libraries... yes
+checking how to hardcode library paths into programs... unsupported
+checking whether stripping libraries is possible... no
+checking dynamic linker characteristics... darwin13.4.0 dyld
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+creating libtool
+checking for perl... perl
+checking for g77... no
+checking for f77... no
+checking for xlf... no
+checking for frt... no
+checking for pgf77... no
+checking for fl32... no
+checking for af77... no
+checking for fort77... no
+checking for f90... no
+checking for xlf90... no
+checking for pgf90... no
+checking for epcf90... no
+checking for f95... no
+checking for fort... no
+checking for xlf95... no
+checking for lf95... no
+checking for g95... no
+checking whether we are using the GNU Fortran 77 compiler... no
+checking whether  accepts -g... no
+checking how to get verbose linking output from ... 
+checking for Fortran 77 libraries... 
+checking for dummy main to link with Fortran 77 libraries... none
+checking whether cc accepts -malign-double... no
+checking whether cc accepts -fstrict-aliasing... yes
+checking whether cc accepts -mcpu=pentiumpro... no
+checking whether cc accepts -mpentiumpro... no
+checking whether cc accepts -O3 -fomit-frame-pointer -fno-schedule-insns -fschedule-insns2 -fstrict-aliasing... no
+
+********************************************************
+* WARNING: The guessed CFLAGS don't seem to work with  *
+* your compiler.                                       *
+* Use  make CFLAGS=..., or edit the top level Makefile *
+********************************************************
+
+checking whether cc accepts -mpreferred-stack-boundary=4... no
+checking for sqrt in -lm... yes
+checking for ANSI C header files... (cached) yes
+checking sys/time.h usability... yes
+checking sys/time.h presence... yes
+checking for sys/time.h... yes
+checking for unistd.h... (cached) yes
+checking getopt.h usability... yes
+checking getopt.h presence... yes
+checking for getopt.h... yes
+checking malloc.h usability... no
+checking malloc.h presence... no
+checking for malloc.h... no
+checking for an ANSI C-conforming const... yes
+checking for size_t... yes
+checking whether time.h and sys/time.h may both be included... yes
+checking for working alloca.h... yes
+checking for alloca... yes
+checking for gettimeofday... yes
+checking for BSDgettimeofday... no
+checking for gethrtime... no
+checking for getopt... yes
+checking for getopt_long... yes
+checking for isnan... yes
+checking for hrtime_t... no
+checking for int... yes
+checking size of int... 4
+checking for long long... yes
+checking size of long long... 8
+checking whether cc accepts "-fkeep-programmers-inline"... no
+checking whether cc accepts "-vomit-frame-pointer"... no
+configure: creating ./config.status
+config.status: creating fftw/Makefile
+config.status: creating tests/Makefile
+config.status: creating rfftw/Makefile
+config.status: creating doc/Makefile
+config.status: creating Makefile
+config.status: creating threads/Makefile
+config.status: creating mpi/Makefile
+config.status: creating fftw.spec
+config.status: creating fftw/config.h
+config.status: creating fftw/fftw.h
+config.status: executing depfiles commands
+Making clean in mpi
+test -z "xyzfftw_mpi.h xyzrfftw_mpi.h" || rm -f xyzfftw_mpi.h xyzrfftw_mpi.h
+test -z "" || rm -f 
+rm -rf .libs _libs
+rm -f *.o core *.core
+rm -f *.lo
+Making clean in threads
+test -z "xyzfftw_threads.h xyzrfftw_threads.h" || rm -f xyzfftw_threads.h xyzrfftw_threads.h
+test -z "" || rm -f 
+rm -rf .libs _libs
+rm -f *.o core *.core
+rm -f *.lo
+Making clean in doc
+rm -rf .libs _libs
+rm -f *.html
+rm -f fftw.aux fftw.cp fftw.cps fftw.ct fftw.fc fftw.ff fftw.fn fftw.fns \
+	  fftw.fp fftw.ky fftw.kys fftw.log fftw.pg fftw.tmp fftw.toc \
+	  fftw.tp fftw.vr fftw.dvi fftw.pdf fftw.ps
+rm -f *.lo
+rm -f vti.tmp
+Making clean in tests
+rm -rf .libs _libs
+ rm -f fftw_test fftw_test
+ rm -f rfftw_test rfftw_test
+rm -f *.o core *.core
+rm -f *.lo
+Making clean in rfftw
+test -z "xyzrfftw.h" || rm -f xyzrfftw.h
+test -z "librfftw.la" || rm -f librfftw.la
+rm -f "./so_locations"
+rm -rf .libs _libs
+rm -f *.o core *.core
+rm -f *.lo
+Making clean in fftw
+test -z "xyzfftw.h" || rm -f xyzfftw.h
+test -z "libfftw.la" || rm -f libfftw.la
+rm -f "./so_locations"
+rm -rf .libs _libs
+rm -f *.o core *.core
+rm -f *.lo
+Making clean in .
+rm -rf .libs _libs
+rm -f *.lo
+Making all in fftw
+/Applications/Xcode.app/Contents/Developer/usr/bin/make  all-am
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_1.lo -MD -MP -MF ".deps/fn_1.Tpo" \
+	  -c -o fn_1.lo `test -f 'fn_1.c' || echo './'`fn_1.c; \
+	then mv ".deps/fn_1.Tpo" ".deps/fn_1.Plo"; \
+	else rm -f ".deps/fn_1.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_2.lo -MD -MP -MF ".deps/fn_2.Tpo" \
+	  -c -o fn_2.lo `test -f 'fn_2.c' || echo './'`fn_2.c; \
+	then mv ".deps/fn_2.Tpo" ".deps/fn_2.Plo"; \
+	else rm -f ".deps/fn_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_3.lo -MD -MP -MF ".deps/fn_3.Tpo" \
+	  -c -o fn_3.lo `test -f 'fn_3.c' || echo './'`fn_3.c; \
+	then mv ".deps/fn_3.Tpo" ".deps/fn_3.Plo"; \
+	else rm -f ".deps/fn_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_4.lo -MD -MP -MF ".deps/fn_4.Tpo" \
+	  -c -o fn_4.lo `test -f 'fn_4.c' || echo './'`fn_4.c; \
+	then mv ".deps/fn_4.Tpo" ".deps/fn_4.Plo"; \
+	else rm -f ".deps/fn_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_5.lo -MD -MP -MF ".deps/fn_5.Tpo" \
+	  -c -o fn_5.lo `test -f 'fn_5.c' || echo './'`fn_5.c; \
+	then mv ".deps/fn_5.Tpo" ".deps/fn_5.Plo"; \
+	else rm -f ".deps/fn_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_6.lo -MD -MP -MF ".deps/fn_6.Tpo" \
+	  -c -o fn_6.lo `test -f 'fn_6.c' || echo './'`fn_6.c; \
+	then mv ".deps/fn_6.Tpo" ".deps/fn_6.Plo"; \
+	else rm -f ".deps/fn_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_7.lo -MD -MP -MF ".deps/fn_7.Tpo" \
+	  -c -o fn_7.lo `test -f 'fn_7.c' || echo './'`fn_7.c; \
+	then mv ".deps/fn_7.Tpo" ".deps/fn_7.Plo"; \
+	else rm -f ".deps/fn_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_8.lo -MD -MP -MF ".deps/fn_8.Tpo" \
+	  -c -o fn_8.lo `test -f 'fn_8.c' || echo './'`fn_8.c; \
+	then mv ".deps/fn_8.Tpo" ".deps/fn_8.Plo"; \
+	else rm -f ".deps/fn_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_9.lo -MD -MP -MF ".deps/fn_9.Tpo" \
+	  -c -o fn_9.lo `test -f 'fn_9.c' || echo './'`fn_9.c; \
+	then mv ".deps/fn_9.Tpo" ".deps/fn_9.Plo"; \
+	else rm -f ".deps/fn_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_10.lo -MD -MP -MF ".deps/fn_10.Tpo" \
+	  -c -o fn_10.lo `test -f 'fn_10.c' || echo './'`fn_10.c; \
+	then mv ".deps/fn_10.Tpo" ".deps/fn_10.Plo"; \
+	else rm -f ".deps/fn_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_11.lo -MD -MP -MF ".deps/fn_11.Tpo" \
+	  -c -o fn_11.lo `test -f 'fn_11.c' || echo './'`fn_11.c; \
+	then mv ".deps/fn_11.Tpo" ".deps/fn_11.Plo"; \
+	else rm -f ".deps/fn_11.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_12.lo -MD -MP -MF ".deps/fn_12.Tpo" \
+	  -c -o fn_12.lo `test -f 'fn_12.c' || echo './'`fn_12.c; \
+	then mv ".deps/fn_12.Tpo" ".deps/fn_12.Plo"; \
+	else rm -f ".deps/fn_12.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_13.lo -MD -MP -MF ".deps/fn_13.Tpo" \
+	  -c -o fn_13.lo `test -f 'fn_13.c' || echo './'`fn_13.c; \
+	then mv ".deps/fn_13.Tpo" ".deps/fn_13.Plo"; \
+	else rm -f ".deps/fn_13.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_14.lo -MD -MP -MF ".deps/fn_14.Tpo" \
+	  -c -o fn_14.lo `test -f 'fn_14.c' || echo './'`fn_14.c; \
+	then mv ".deps/fn_14.Tpo" ".deps/fn_14.Plo"; \
+	else rm -f ".deps/fn_14.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_15.lo -MD -MP -MF ".deps/fn_15.Tpo" \
+	  -c -o fn_15.lo `test -f 'fn_15.c' || echo './'`fn_15.c; \
+	then mv ".deps/fn_15.Tpo" ".deps/fn_15.Plo"; \
+	else rm -f ".deps/fn_15.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_16.lo -MD -MP -MF ".deps/fn_16.Tpo" \
+	  -c -o fn_16.lo `test -f 'fn_16.c' || echo './'`fn_16.c; \
+	then mv ".deps/fn_16.Tpo" ".deps/fn_16.Plo"; \
+	else rm -f ".deps/fn_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_32.lo -MD -MP -MF ".deps/fn_32.Tpo" \
+	  -c -o fn_32.lo `test -f 'fn_32.c' || echo './'`fn_32.c; \
+	then mv ".deps/fn_32.Tpo" ".deps/fn_32.Plo"; \
+	else rm -f ".deps/fn_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fn_64.lo -MD -MP -MF ".deps/fn_64.Tpo" \
+	  -c -o fn_64.lo `test -f 'fn_64.c' || echo './'`fn_64.c; \
+	then mv ".deps/fn_64.Tpo" ".deps/fn_64.Plo"; \
+	else rm -f ".deps/fn_64.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_2.lo -MD -MP -MF ".deps/ftw_2.Tpo" \
+	  -c -o ftw_2.lo `test -f 'ftw_2.c' || echo './'`ftw_2.c; \
+	then mv ".deps/ftw_2.Tpo" ".deps/ftw_2.Plo"; \
+	else rm -f ".deps/ftw_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_3.lo -MD -MP -MF ".deps/ftw_3.Tpo" \
+	  -c -o ftw_3.lo `test -f 'ftw_3.c' || echo './'`ftw_3.c; \
+	then mv ".deps/ftw_3.Tpo" ".deps/ftw_3.Plo"; \
+	else rm -f ".deps/ftw_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_4.lo -MD -MP -MF ".deps/ftw_4.Tpo" \
+	  -c -o ftw_4.lo `test -f 'ftw_4.c' || echo './'`ftw_4.c; \
+	then mv ".deps/ftw_4.Tpo" ".deps/ftw_4.Plo"; \
+	else rm -f ".deps/ftw_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_5.lo -MD -MP -MF ".deps/ftw_5.Tpo" \
+	  -c -o ftw_5.lo `test -f 'ftw_5.c' || echo './'`ftw_5.c; \
+	then mv ".deps/ftw_5.Tpo" ".deps/ftw_5.Plo"; \
+	else rm -f ".deps/ftw_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_6.lo -MD -MP -MF ".deps/ftw_6.Tpo" \
+	  -c -o ftw_6.lo `test -f 'ftw_6.c' || echo './'`ftw_6.c; \
+	then mv ".deps/ftw_6.Tpo" ".deps/ftw_6.Plo"; \
+	else rm -f ".deps/ftw_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_7.lo -MD -MP -MF ".deps/ftw_7.Tpo" \
+	  -c -o ftw_7.lo `test -f 'ftw_7.c' || echo './'`ftw_7.c; \
+	then mv ".deps/ftw_7.Tpo" ".deps/ftw_7.Plo"; \
+	else rm -f ".deps/ftw_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_8.lo -MD -MP -MF ".deps/ftw_8.Tpo" \
+	  -c -o ftw_8.lo `test -f 'ftw_8.c' || echo './'`ftw_8.c; \
+	then mv ".deps/ftw_8.Tpo" ".deps/ftw_8.Plo"; \
+	else rm -f ".deps/ftw_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_9.lo -MD -MP -MF ".deps/ftw_9.Tpo" \
+	  -c -o ftw_9.lo `test -f 'ftw_9.c' || echo './'`ftw_9.c; \
+	then mv ".deps/ftw_9.Tpo" ".deps/ftw_9.Plo"; \
+	else rm -f ".deps/ftw_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_10.lo -MD -MP -MF ".deps/ftw_10.Tpo" \
+	  -c -o ftw_10.lo `test -f 'ftw_10.c' || echo './'`ftw_10.c; \
+	then mv ".deps/ftw_10.Tpo" ".deps/ftw_10.Plo"; \
+	else rm -f ".deps/ftw_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_16.lo -MD -MP -MF ".deps/ftw_16.Tpo" \
+	  -c -o ftw_16.lo `test -f 'ftw_16.c' || echo './'`ftw_16.c; \
+	then mv ".deps/ftw_16.Tpo" ".deps/ftw_16.Plo"; \
+	else rm -f ".deps/ftw_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_32.lo -MD -MP -MF ".deps/ftw_32.Tpo" \
+	  -c -o ftw_32.lo `test -f 'ftw_32.c' || echo './'`ftw_32.c; \
+	then mv ".deps/ftw_32.Tpo" ".deps/ftw_32.Plo"; \
+	else rm -f ".deps/ftw_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftw_64.lo -MD -MP -MF ".deps/ftw_64.Tpo" \
+	  -c -o ftw_64.lo `test -f 'ftw_64.c' || echo './'`ftw_64.c; \
+	then mv ".deps/ftw_64.Tpo" ".deps/ftw_64.Plo"; \
+	else rm -f ".deps/ftw_64.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_1.lo -MD -MP -MF ".deps/fni_1.Tpo" \
+	  -c -o fni_1.lo `test -f 'fni_1.c' || echo './'`fni_1.c; \
+	then mv ".deps/fni_1.Tpo" ".deps/fni_1.Plo"; \
+	else rm -f ".deps/fni_1.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_2.lo -MD -MP -MF ".deps/fni_2.Tpo" \
+	  -c -o fni_2.lo `test -f 'fni_2.c' || echo './'`fni_2.c; \
+	then mv ".deps/fni_2.Tpo" ".deps/fni_2.Plo"; \
+	else rm -f ".deps/fni_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_3.lo -MD -MP -MF ".deps/fni_3.Tpo" \
+	  -c -o fni_3.lo `test -f 'fni_3.c' || echo './'`fni_3.c; \
+	then mv ".deps/fni_3.Tpo" ".deps/fni_3.Plo"; \
+	else rm -f ".deps/fni_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_4.lo -MD -MP -MF ".deps/fni_4.Tpo" \
+	  -c -o fni_4.lo `test -f 'fni_4.c' || echo './'`fni_4.c; \
+	then mv ".deps/fni_4.Tpo" ".deps/fni_4.Plo"; \
+	else rm -f ".deps/fni_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_5.lo -MD -MP -MF ".deps/fni_5.Tpo" \
+	  -c -o fni_5.lo `test -f 'fni_5.c' || echo './'`fni_5.c; \
+	then mv ".deps/fni_5.Tpo" ".deps/fni_5.Plo"; \
+	else rm -f ".deps/fni_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_6.lo -MD -MP -MF ".deps/fni_6.Tpo" \
+	  -c -o fni_6.lo `test -f 'fni_6.c' || echo './'`fni_6.c; \
+	then mv ".deps/fni_6.Tpo" ".deps/fni_6.Plo"; \
+	else rm -f ".deps/fni_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_7.lo -MD -MP -MF ".deps/fni_7.Tpo" \
+	  -c -o fni_7.lo `test -f 'fni_7.c' || echo './'`fni_7.c; \
+	then mv ".deps/fni_7.Tpo" ".deps/fni_7.Plo"; \
+	else rm -f ".deps/fni_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_8.lo -MD -MP -MF ".deps/fni_8.Tpo" \
+	  -c -o fni_8.lo `test -f 'fni_8.c' || echo './'`fni_8.c; \
+	then mv ".deps/fni_8.Tpo" ".deps/fni_8.Plo"; \
+	else rm -f ".deps/fni_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_9.lo -MD -MP -MF ".deps/fni_9.Tpo" \
+	  -c -o fni_9.lo `test -f 'fni_9.c' || echo './'`fni_9.c; \
+	then mv ".deps/fni_9.Tpo" ".deps/fni_9.Plo"; \
+	else rm -f ".deps/fni_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_10.lo -MD -MP -MF ".deps/fni_10.Tpo" \
+	  -c -o fni_10.lo `test -f 'fni_10.c' || echo './'`fni_10.c; \
+	then mv ".deps/fni_10.Tpo" ".deps/fni_10.Plo"; \
+	else rm -f ".deps/fni_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_11.lo -MD -MP -MF ".deps/fni_11.Tpo" \
+	  -c -o fni_11.lo `test -f 'fni_11.c' || echo './'`fni_11.c; \
+	then mv ".deps/fni_11.Tpo" ".deps/fni_11.Plo"; \
+	else rm -f ".deps/fni_11.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_12.lo -MD -MP -MF ".deps/fni_12.Tpo" \
+	  -c -o fni_12.lo `test -f 'fni_12.c' || echo './'`fni_12.c; \
+	then mv ".deps/fni_12.Tpo" ".deps/fni_12.Plo"; \
+	else rm -f ".deps/fni_12.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_13.lo -MD -MP -MF ".deps/fni_13.Tpo" \
+	  -c -o fni_13.lo `test -f 'fni_13.c' || echo './'`fni_13.c; \
+	then mv ".deps/fni_13.Tpo" ".deps/fni_13.Plo"; \
+	else rm -f ".deps/fni_13.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_14.lo -MD -MP -MF ".deps/fni_14.Tpo" \
+	  -c -o fni_14.lo `test -f 'fni_14.c' || echo './'`fni_14.c; \
+	then mv ".deps/fni_14.Tpo" ".deps/fni_14.Plo"; \
+	else rm -f ".deps/fni_14.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_15.lo -MD -MP -MF ".deps/fni_15.Tpo" \
+	  -c -o fni_15.lo `test -f 'fni_15.c' || echo './'`fni_15.c; \
+	then mv ".deps/fni_15.Tpo" ".deps/fni_15.Plo"; \
+	else rm -f ".deps/fni_15.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_16.lo -MD -MP -MF ".deps/fni_16.Tpo" \
+	  -c -o fni_16.lo `test -f 'fni_16.c' || echo './'`fni_16.c; \
+	then mv ".deps/fni_16.Tpo" ".deps/fni_16.Plo"; \
+	else rm -f ".deps/fni_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_32.lo -MD -MP -MF ".deps/fni_32.Tpo" \
+	  -c -o fni_32.lo `test -f 'fni_32.c' || echo './'`fni_32.c; \
+	then mv ".deps/fni_32.Tpo" ".deps/fni_32.Plo"; \
+	else rm -f ".deps/fni_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fni_64.lo -MD -MP -MF ".deps/fni_64.Tpo" \
+	  -c -o fni_64.lo `test -f 'fni_64.c' || echo './'`fni_64.c; \
+	then mv ".deps/fni_64.Tpo" ".deps/fni_64.Plo"; \
+	else rm -f ".deps/fni_64.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_2.lo -MD -MP -MF ".deps/ftwi_2.Tpo" \
+	  -c -o ftwi_2.lo `test -f 'ftwi_2.c' || echo './'`ftwi_2.c; \
+	then mv ".deps/ftwi_2.Tpo" ".deps/ftwi_2.Plo"; \
+	else rm -f ".deps/ftwi_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_3.lo -MD -MP -MF ".deps/ftwi_3.Tpo" \
+	  -c -o ftwi_3.lo `test -f 'ftwi_3.c' || echo './'`ftwi_3.c; \
+	then mv ".deps/ftwi_3.Tpo" ".deps/ftwi_3.Plo"; \
+	else rm -f ".deps/ftwi_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_4.lo -MD -MP -MF ".deps/ftwi_4.Tpo" \
+	  -c -o ftwi_4.lo `test -f 'ftwi_4.c' || echo './'`ftwi_4.c; \
+	then mv ".deps/ftwi_4.Tpo" ".deps/ftwi_4.Plo"; \
+	else rm -f ".deps/ftwi_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_5.lo -MD -MP -MF ".deps/ftwi_5.Tpo" \
+	  -c -o ftwi_5.lo `test -f 'ftwi_5.c' || echo './'`ftwi_5.c; \
+	then mv ".deps/ftwi_5.Tpo" ".deps/ftwi_5.Plo"; \
+	else rm -f ".deps/ftwi_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_6.lo -MD -MP -MF ".deps/ftwi_6.Tpo" \
+	  -c -o ftwi_6.lo `test -f 'ftwi_6.c' || echo './'`ftwi_6.c; \
+	then mv ".deps/ftwi_6.Tpo" ".deps/ftwi_6.Plo"; \
+	else rm -f ".deps/ftwi_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_7.lo -MD -MP -MF ".deps/ftwi_7.Tpo" \
+	  -c -o ftwi_7.lo `test -f 'ftwi_7.c' || echo './'`ftwi_7.c; \
+	then mv ".deps/ftwi_7.Tpo" ".deps/ftwi_7.Plo"; \
+	else rm -f ".deps/ftwi_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_8.lo -MD -MP -MF ".deps/ftwi_8.Tpo" \
+	  -c -o ftwi_8.lo `test -f 'ftwi_8.c' || echo './'`ftwi_8.c; \
+	then mv ".deps/ftwi_8.Tpo" ".deps/ftwi_8.Plo"; \
+	else rm -f ".deps/ftwi_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_9.lo -MD -MP -MF ".deps/ftwi_9.Tpo" \
+	  -c -o ftwi_9.lo `test -f 'ftwi_9.c' || echo './'`ftwi_9.c; \
+	then mv ".deps/ftwi_9.Tpo" ".deps/ftwi_9.Plo"; \
+	else rm -f ".deps/ftwi_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_10.lo -MD -MP -MF ".deps/ftwi_10.Tpo" \
+	  -c -o ftwi_10.lo `test -f 'ftwi_10.c' || echo './'`ftwi_10.c; \
+	then mv ".deps/ftwi_10.Tpo" ".deps/ftwi_10.Plo"; \
+	else rm -f ".deps/ftwi_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_16.lo -MD -MP -MF ".deps/ftwi_16.Tpo" \
+	  -c -o ftwi_16.lo `test -f 'ftwi_16.c' || echo './'`ftwi_16.c; \
+	then mv ".deps/ftwi_16.Tpo" ".deps/ftwi_16.Plo"; \
+	else rm -f ".deps/ftwi_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_32.lo -MD -MP -MF ".deps/ftwi_32.Tpo" \
+	  -c -o ftwi_32.lo `test -f 'ftwi_32.c' || echo './'`ftwi_32.c; \
+	then mv ".deps/ftwi_32.Tpo" ".deps/ftwi_32.Plo"; \
+	else rm -f ".deps/ftwi_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT ftwi_64.lo -MD -MP -MF ".deps/ftwi_64.Tpo" \
+	  -c -o ftwi_64.lo `test -f 'ftwi_64.c' || echo './'`ftwi_64.c; \
+	then mv ".deps/ftwi_64.Tpo" ".deps/ftwi_64.Plo"; \
+	else rm -f ".deps/ftwi_64.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT timer.lo -MD -MP -MF ".deps/timer.Tpo" \
+	  -c -o timer.lo `test -f 'timer.c' || echo './'`timer.c; \
+	then mv ".deps/timer.Tpo" ".deps/timer.Plo"; \
+	else rm -f ".deps/timer.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT config.lo -MD -MP -MF ".deps/config.Tpo" \
+	  -c -o config.lo `test -f 'config.c' || echo './'`config.c; \
+	then mv ".deps/config.Tpo" ".deps/config.Plo"; \
+	else rm -f ".deps/config.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT planner.lo -MD -MP -MF ".deps/planner.Tpo" \
+	  -c -o planner.lo `test -f 'planner.c' || echo './'`planner.c; \
+	then mv ".deps/planner.Tpo" ".deps/planner.Plo"; \
+	else rm -f ".deps/planner.Tpo"; exit 1; \
+	fi
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_1.lo -MD -MP -MF .deps/fn_1.Tpo -c fn_1.c  -fno-common -DPIC -o fn_1.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_3.lo -MD -MP -MF .deps/fn_3.Tpo -c fn_3.c  -fno-common -DPIC -o fn_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_4.lo -MD -MP -MF .deps/fn_4.Tpo -c fn_4.c  -fno-common -DPIC -o fn_4.o
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT twiddle.lo -MD -MP -MF ".deps/twiddle.Tpo" \
+	  -c -o twiddle.lo `test -f 'twiddle.c' || echo './'`twiddle.c; \
+	then mv ".deps/twiddle.Tpo" ".deps/twiddle.Plo"; \
+	else rm -f ".deps/twiddle.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT executor.lo -MD -MP -MF ".deps/executor.Tpo" \
+	  -c -o executor.lo `test -f 'executor.c' || echo './'`executor.c; \
+	then mv ".deps/executor.Tpo" ".deps/executor.Plo"; \
+	else rm -f ".deps/executor.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT generic.lo -MD -MP -MF ".deps/generic.Tpo" \
+	  -c -o generic.lo `test -f 'generic.c' || echo './'`generic.c; \
+	then mv ".deps/generic.Tpo" ".deps/generic.Plo"; \
+	else rm -f ".deps/generic.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fftwnd.lo -MD -MP -MF ".deps/fftwnd.Tpo" \
+	  -c -o fftwnd.lo `test -f 'fftwnd.c' || echo './'`fftwnd.c; \
+	then mv ".deps/fftwnd.Tpo" ".deps/fftwnd.Plo"; \
+	else rm -f ".deps/fftwnd.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT malloc.lo -MD -MP -MF ".deps/malloc.Tpo" \
+	  -c -o malloc.lo `test -f 'malloc.c' || echo './'`malloc.c; \
+	then mv ".deps/malloc.Tpo" ".deps/malloc.Plo"; \
+	else rm -f ".deps/malloc.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT wisdom.lo -MD -MP -MF ".deps/wisdom.Tpo" \
+	  -c -o wisdom.lo `test -f 'wisdom.c' || echo './'`wisdom.c; \
+	then mv ".deps/wisdom.Tpo" ".deps/wisdom.Plo"; \
+	else rm -f ".deps/wisdom.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT wisdomio.lo -MD -MP -MF ".deps/wisdomio.Tpo" \
+	  -c -o wisdomio.lo `test -f 'wisdomio.c' || echo './'`wisdomio.c; \
+	then mv ".deps/wisdomio.Tpo" ".deps/wisdomio.Plo"; \
+	else rm -f ".deps/wisdomio.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT putils.lo -MD -MP -MF ".deps/putils.Tpo" \
+	  -c -o putils.lo `test -f 'putils.c' || echo './'`putils.c; \
+	then mv ".deps/putils.Tpo" ".deps/putils.Plo"; \
+	else rm -f ".deps/putils.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT rader.lo -MD -MP -MF ".deps/rader.Tpo" \
+	  -c -o rader.lo `test -f 'rader.c' || echo './'`rader.c; \
+	then mv ".deps/rader.Tpo" ".deps/rader.Plo"; \
+	else rm -f ".deps/rader.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I.     -MT fftwf77.lo -MD -MP -MF ".deps/fftwf77.Tpo" \
+	  -c -o fftwf77.lo `test -f 'fftwf77.c' || echo './'`fftwf77.c; \
+	then mv ".deps/fftwf77.Tpo" ".deps/fftwf77.Plo"; \
+	else rm -f ".deps/fftwf77.Tpo"; exit 1; \
+	fi
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_5.lo -MD -MP -MF .deps/fn_5.Tpo -c fn_5.c  -fno-common -DPIC -o fn_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_2.lo -MD -MP -MF .deps/fn_2.Tpo -c fn_2.c  -fno-common -DPIC -o fn_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_7.lo -MD -MP -MF .deps/fn_7.Tpo -c fn_7.c  -fno-common -DPIC -o fn_7.o
+echo timestamp > fn_1.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_32.lo -MD -MP -MF .deps/fn_32.Tpo -c fn_32.c  -fno-common -DPIC -o fn_32.o
+echo timestamp > fn_3.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_3.lo -MD -MP -MF .deps/ftw_3.Tpo -c ftw_3.c  -fno-common -DPIC -o ftw_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_8.lo -MD -MP -MF .deps/fn_8.Tpo -c fn_8.c  -fno-common -DPIC -o fn_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_16.lo -MD -MP -MF .deps/fn_16.Tpo -c fn_16.c  -fno-common -DPIC -o fn_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_7.lo -MD -MP -MF .deps/fni_7.Tpo -c fni_7.c  -fno-common -DPIC -o fni_7.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_3.lo -MD -MP -MF .deps/fni_3.Tpo -c fni_3.c  -fno-common -DPIC -o fni_3.o
+echo timestamp > fn_4.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_5.lo -MD -MP -MF .deps/fni_5.Tpo -c fni_5.c  -fno-common -DPIC -o fni_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_5.lo -MD -MP -MF .deps/ftw_5.Tpo -c ftw_5.c  -fno-common -DPIC -o ftw_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_11.lo -MD -MP -MF .deps/fn_11.Tpo -c fn_11.c  -fno-common -DPIC -o fn_11.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_1.lo -MD -MP -MF .deps/fni_1.Tpo -c fni_1.c  -fno-common -DPIC -o fni_1.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_2.lo -MD -MP -MF .deps/fni_2.Tpo -c fni_2.c  -fno-common -DPIC -o fni_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_6.lo -MD -MP -MF .deps/fni_6.Tpo -c fni_6.c  -fno-common -DPIC -o fni_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_10.lo -MD -MP -MF .deps/fn_10.Tpo -c fn_10.c  -fno-common -DPIC -o fn_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_64.lo -MD -MP -MF .deps/ftw_64.Tpo -c ftw_64.c  -fno-common -DPIC -o ftw_64.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_9.lo -MD -MP -MF .deps/ftw_9.Tpo -c ftw_9.c  -fno-common -DPIC -o ftw_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_6.lo -MD -MP -MF .deps/ftw_6.Tpo -c ftw_6.c  -fno-common -DPIC -o ftw_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_14.lo -MD -MP -MF .deps/fn_14.Tpo -c fn_14.c  -fno-common -DPIC -o fn_14.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_7.lo -MD -MP -MF .deps/ftw_7.Tpo -c ftw_7.c  -fno-common -DPIC -o ftw_7.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_4.lo -MD -MP -MF .deps/fni_4.Tpo -c fni_4.c  -fno-common -DPIC -o fni_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_64.lo -MD -MP -MF .deps/fn_64.Tpo -c fn_64.c  -fno-common -DPIC -o fn_64.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_15.lo -MD -MP -MF .deps/fn_15.Tpo -c fn_15.c  -fno-common -DPIC -o fn_15.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_16.lo -MD -MP -MF .deps/ftw_16.Tpo -c ftw_16.c  -fno-common -DPIC -o ftw_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_10.lo -MD -MP -MF .deps/ftw_10.Tpo -c ftw_10.c  -fno-common -DPIC -o ftw_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_2.lo -MD -MP -MF .deps/ftw_2.Tpo -c ftw_2.c  -fno-common -DPIC -o ftw_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_12.lo -MD -MP -MF .deps/fn_12.Tpo -c fn_12.c  -fno-common -DPIC -o fn_12.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_6.lo -MD -MP -MF .deps/fn_6.Tpo -c fn_6.c  -fno-common -DPIC -o fn_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_9.lo -MD -MP -MF .deps/fn_9.Tpo -c fn_9.c  -fno-common -DPIC -o fn_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_4.lo -MD -MP -MF .deps/ftw_4.Tpo -c ftw_4.c  -fno-common -DPIC -o ftw_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_8.lo -MD -MP -MF .deps/ftw_8.Tpo -c ftw_8.c  -fno-common -DPIC -o ftw_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftw_32.lo -MD -MP -MF .deps/ftw_32.Tpo -c ftw_32.c  -fno-common -DPIC -o ftw_32.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fn_13.lo -MD -MP -MF .deps/fn_13.Tpo -c fn_13.c  -fno-common -DPIC -o fn_13.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_10.lo -MD -MP -MF .deps/fni_10.Tpo -c fni_10.c  -fno-common -DPIC -o fni_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_9.lo -MD -MP -MF .deps/fni_9.Tpo -c fni_9.c  -fno-common -DPIC -o fni_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_8.lo -MD -MP -MF .deps/fni_8.Tpo -c fni_8.c  -fno-common -DPIC -o fni_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_13.lo -MD -MP -MF .deps/fni_13.Tpo -c fni_13.c  -fno-common -DPIC -o fni_13.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_12.lo -MD -MP -MF .deps/fni_12.Tpo -c fni_12.c  -fno-common -DPIC -o fni_12.o
+echo timestamp > fni_2.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_32.lo -MD -MP -MF .deps/fni_32.Tpo -c fni_32.c  -fno-common -DPIC -o fni_32.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_16.lo -MD -MP -MF .deps/fni_16.Tpo -c fni_16.c  -fno-common -DPIC -o fni_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_9.lo -MD -MP -MF .deps/ftwi_9.Tpo -c ftwi_9.c  -fno-common -DPIC -o ftwi_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_10.lo -MD -MP -MF .deps/ftwi_10.Tpo -c ftwi_10.c  -fno-common -DPIC -o ftwi_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_64.lo -MD -MP -MF .deps/fni_64.Tpo -c fni_64.c  -fno-common -DPIC -o fni_64.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_14.lo -MD -MP -MF .deps/fni_14.Tpo -c fni_14.c  -fno-common -DPIC -o fni_14.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_3.lo -MD -MP -MF .deps/ftwi_3.Tpo -c ftwi_3.c  -fno-common -DPIC -o ftwi_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_6.lo -MD -MP -MF .deps/ftwi_6.Tpo -c ftwi_6.c  -fno-common -DPIC -o ftwi_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_8.lo -MD -MP -MF .deps/ftwi_8.Tpo -c ftwi_8.c  -fno-common -DPIC -o ftwi_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_11.lo -MD -MP -MF .deps/fni_11.Tpo -c fni_11.c  -fno-common -DPIC -o fni_11.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_2.lo -MD -MP -MF .deps/ftwi_2.Tpo -c ftwi_2.c  -fno-common -DPIC -o ftwi_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_5.lo -MD -MP -MF .deps/ftwi_5.Tpo -c ftwi_5.c  -fno-common -DPIC -o ftwi_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_4.lo -MD -MP -MF .deps/ftwi_4.Tpo -c ftwi_4.c  -fno-common -DPIC -o ftwi_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_7.lo -MD -MP -MF .deps/ftwi_7.Tpo -c ftwi_7.c  -fno-common -DPIC -o ftwi_7.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fni_15.lo -MD -MP -MF .deps/fni_15.Tpo -c fni_15.c  -fno-common -DPIC -o fni_15.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_16.lo -MD -MP -MF .deps/ftwi_16.Tpo -c ftwi_16.c  -fno-common -DPIC -o ftwi_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT timer.lo -MD -MP -MF .deps/timer.Tpo -c timer.c  -fno-common -DPIC -o timer.o
+echo timestamp > fn_2.lo
+echo timestamp > fni_3.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_32.lo -MD -MP -MF .deps/ftwi_32.Tpo -c ftwi_32.c  -fno-common -DPIC -o ftwi_32.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT ftwi_64.lo -MD -MP -MF .deps/ftwi_64.Tpo -c ftwi_64.c  -fno-common -DPIC -o ftwi_64.o
+echo timestamp > ftw_2.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT config.lo -MD -MP -MF .deps/config.Tpo -c config.c  -fno-common -DPIC -o config.o
+echo timestamp > ftwi_3.lo
+echo timestamp > fni_5.lo
+echo timestamp > fni_1.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT malloc.lo -MD -MP -MF .deps/malloc.Tpo -c malloc.c  -fno-common -DPIC -o malloc.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fftwnd.lo -MD -MP -MF .deps/fftwnd.Tpo -c fftwnd.c  -fno-common -DPIC -o fftwnd.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT executor.lo -MD -MP -MF .deps/executor.Tpo -c executor.c  -fno-common -DPIC -o executor.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT wisdom.lo -MD -MP -MF .deps/wisdom.Tpo -c wisdom.c  -fno-common -DPIC -o wisdom.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT fftwf77.lo -MD -MP -MF .deps/fftwf77.Tpo -c fftwf77.c  -fno-common -DPIC -o fftwf77.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT putils.lo -MD -MP -MF .deps/putils.Tpo -c putils.c  -fno-common -DPIC -o putils.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT generic.lo -MD -MP -MF .deps/generic.Tpo -c generic.c  -fno-common -DPIC -o generic.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT wisdomio.lo -MD -MP -MF .deps/wisdomio.Tpo -c wisdomio.c  -fno-common -DPIC -o wisdomio.o
+echo timestamp > fn_7.lo
+echo timestamp > fn_5.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT planner.lo -MD -MP -MF .deps/planner.Tpo -c planner.c  -fno-common -DPIC -o planner.o
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT twiddle.lo -MD -MP -MF .deps/twiddle.Tpo -c twiddle.c  -fno-common -DPIC -o twiddle.o
+echo timestamp > ftw_3.lo
+echo timestamp > fni_6.lo
+echo timestamp > fni_4.lo
+echo timestamp > ftwi_7.lo
+echo timestamp > fn_9.lo
+echo timestamp > fni_7.lo
+echo timestamp > ftwi_4.lo
+echo timestamp > ftw_7.lo
+echo timestamp > ftwi_6.lo
+echo timestamp > ftw_6.lo
+cc -DHAVE_CONFIG_H -I. -I. -I. -I. -I./../fftw -I. -MT rader.lo -MD -MP -MF .deps/rader.Tpo -c rader.c  -fno-common -DPIC -o rader.o
+echo timestamp > fn_8.lo
+echo timestamp > ftw_5.lo
+echo timestamp > fni_8.lo
+echo timestamp > fni_9.lo
+echo timestamp > ftwi_9.lo
+echo timestamp > fn_16.lo
+echo timestamp > ftwi_2.lo
+echo timestamp > fn_10.lo
+echo timestamp > ftw_10.lo
+echo timestamp > fn_11.lo
+echo timestamp > ftw_9.lo
+echo timestamp > fftwf77.lo
+echo timestamp > ftw_4.lo
+echo timestamp > fn_12.lo
+echo timestamp > fn_32.lo
+echo timestamp > fn_15.lo
+echo timestamp > generic.lo
+echo timestamp > ftw_16.lo
+echo timestamp > wisdomio.lo
+echo timestamp > fn_6.lo
+echo timestamp > executor.lo
+echo timestamp > ftwi_8.lo
+echo timestamp > wisdom.lo
+                           echo timestamp > fni_11.lo
+echo timestamp > ftwi_5.lo
+echo timestamp > fni_13.lo
+echo timestamp > fni_14.lo
+echo timestamp > timer.lo
+echo timestamp > fni_16.lo
+echo timestamp > fni_12.lo
+echo timestamp > ftw_8.lo
+echo timestamp > fni_10.lo
+echo timestamp > ftwi_10.lo
+echo timestamp > malloc.lo
+echo timestamp > config.lo
+echo timestamp > fn_14.lo
+echo timestamp > ftwi_16.lo
+echo timestamp > fn_13.lo
+echo timestamp > fni_15.lo
+echo timestamp > fni_32.lo
+echo timestamp > twiddle.lo
+echo timestamp > ftwi_32.lo
+echo timestamp > planner.lo
+echo timestamp > rader.lo
+echo timestamp > fftwnd.lo
+echo timestamp > putils.lo
+echo timestamp > fn_64.lo
+echo timestamp > fni_64.lo
+echo timestamp > ftw_64.lo
+echo timestamp > ftwi_64.lo
+/bin/sh ../libtool --mode=link cc     -o libfftw.la -rpath /Users/lsamoylv/WPG/build/lib -version-info 2:7:0 fn_1.lo fn_2.lo fn_3.lo fn_4.lo fn_5.lo fn_6.lo fn_7.lo fn_8.lo fn_9.lo fn_10.lo fn_11.lo fn_12.lo fn_13.lo fn_14.lo fn_15.lo fn_16.lo fn_32.lo fn_64.lo ftw_2.lo ftw_3.lo ftw_4.lo ftw_5.lo ftw_6.lo ftw_7.lo ftw_8.lo ftw_9.lo ftw_10.lo ftw_16.lo ftw_32.lo ftw_64.lo fni_1.lo fni_2.lo fni_3.lo fni_4.lo fni_5.lo fni_6.lo fni_7.lo fni_8.lo fni_9.lo fni_10.lo fni_11.lo fni_12.lo fni_13.lo fni_14.lo fni_15.lo fni_16.lo fni_32.lo fni_64.lo ftwi_2.lo ftwi_3.lo ftwi_4.lo ftwi_5.lo ftwi_6.lo ftwi_7.lo ftwi_8.lo ftwi_9.lo ftwi_10.lo ftwi_16.lo ftwi_32.lo ftwi_64.lo timer.lo config.lo planner.lo twiddle.lo executor.lo generic.lo fftwnd.lo malloc.lo wisdom.lo wisdomio.lo putils.lo rader.lo fftwf77.lo  -lm 
+mkdir .libs
+rm -fr .libs/libfftw.la .libs/libfftw.* .libs/libfftw.*
+ar cru .libs/libfftw.a  fn_1.o fn_2.o fn_3.o fn_4.o fn_5.o fn_6.o fn_7.o fn_8.o fn_9.o fn_10.o fn_11.o fn_12.o fn_13.o fn_14.o fn_15.o fn_16.o fn_32.o fn_64.o ftw_2.o ftw_3.o ftw_4.o ftw_5.o ftw_6.o ftw_7.o ftw_8.o ftw_9.o ftw_10.o ftw_16.o ftw_32.o ftw_64.o fni_1.o fni_2.o fni_3.o fni_4.o fni_5.o fni_6.o fni_7.o fni_8.o fni_9.o fni_10.o fni_11.o fni_12.o fni_13.o fni_14.o fni_15.o fni_16.o fni_32.o fni_64.o ftwi_2.o ftwi_3.o ftwi_4.o ftwi_5.o ftwi_6.o ftwi_7.o ftwi_8.o ftwi_9.o ftwi_10.o ftwi_16.o ftwi_32.o ftwi_64.o timer.o config.o planner.o twiddle.o executor.o generic.o fftwnd.o malloc.o wisdom.o wisdomio.o putils.o rader.o fftwf77.o 
+ranlib .libs/libfftw.a
+creating libfftw.la
+(cd .libs && rm -f libfftw.la && ln -s ../libfftw.la libfftw.la)
+Making all in rfftw
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_1.lo -MD -MP -MF ".deps/frc_1.Tpo" \
+	  -c -o frc_1.lo `test -f 'frc_1.c' || echo './'`frc_1.c; \
+	then mv ".deps/frc_1.Tpo" ".deps/frc_1.Plo"; \
+	else rm -f ".deps/frc_1.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_2.lo -MD -MP -MF ".deps/frc_2.Tpo" \
+	  -c -o frc_2.lo `test -f 'frc_2.c' || echo './'`frc_2.c; \
+	then mv ".deps/frc_2.Tpo" ".deps/frc_2.Plo"; \
+	else rm -f ".deps/frc_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_3.lo -MD -MP -MF ".deps/frc_3.Tpo" \
+	  -c -o frc_3.lo `test -f 'frc_3.c' || echo './'`frc_3.c; \
+	then mv ".deps/frc_3.Tpo" ".deps/frc_3.Plo"; \
+	else rm -f ".deps/frc_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_4.lo -MD -MP -MF ".deps/frc_4.Tpo" \
+	  -c -o frc_4.lo `test -f 'frc_4.c' || echo './'`frc_4.c; \
+	then mv ".deps/frc_4.Tpo" ".deps/frc_4.Plo"; \
+	else rm -f ".deps/frc_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_5.lo -MD -MP -MF ".deps/frc_5.Tpo" \
+	  -c -o frc_5.lo `test -f 'frc_5.c' || echo './'`frc_5.c; \
+	then mv ".deps/frc_5.Tpo" ".deps/frc_5.Plo"; \
+	else rm -f ".deps/frc_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_6.lo -MD -MP -MF ".deps/frc_6.Tpo" \
+	  -c -o frc_6.lo `test -f 'frc_6.c' || echo './'`frc_6.c; \
+	then mv ".deps/frc_6.Tpo" ".deps/frc_6.Plo"; \
+	else rm -f ".deps/frc_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_7.lo -MD -MP -MF ".deps/frc_7.Tpo" \
+	  -c -o frc_7.lo `test -f 'frc_7.c' || echo './'`frc_7.c; \
+	then mv ".deps/frc_7.Tpo" ".deps/frc_7.Plo"; \
+	else rm -f ".deps/frc_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_8.lo -MD -MP -MF ".deps/frc_8.Tpo" \
+	  -c -o frc_8.lo `test -f 'frc_8.c' || echo './'`frc_8.c; \
+	then mv ".deps/frc_8.Tpo" ".deps/frc_8.Plo"; \
+	else rm -f ".deps/frc_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_9.lo -MD -MP -MF ".deps/frc_9.Tpo" \
+	  -c -o frc_9.lo `test -f 'frc_9.c' || echo './'`frc_9.c; \
+	then mv ".deps/frc_9.Tpo" ".deps/frc_9.Plo"; \
+	else rm -f ".deps/frc_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_10.lo -MD -MP -MF ".deps/frc_10.Tpo" \
+	  -c -o frc_10.lo `test -f 'frc_10.c' || echo './'`frc_10.c; \
+	then mv ".deps/frc_10.Tpo" ".deps/frc_10.Plo"; \
+	else rm -f ".deps/frc_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_11.lo -MD -MP -MF ".deps/frc_11.Tpo" \
+	  -c -o frc_11.lo `test -f 'frc_11.c' || echo './'`frc_11.c; \
+	then mv ".deps/frc_11.Tpo" ".deps/frc_11.Plo"; \
+	else rm -f ".deps/frc_11.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_12.lo -MD -MP -MF ".deps/frc_12.Tpo" \
+	  -c -o frc_12.lo `test -f 'frc_12.c' || echo './'`frc_12.c; \
+	then mv ".deps/frc_12.Tpo" ".deps/frc_12.Plo"; \
+	else rm -f ".deps/frc_12.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_13.lo -MD -MP -MF ".deps/frc_13.Tpo" \
+	  -c -o frc_13.lo `test -f 'frc_13.c' || echo './'`frc_13.c; \
+	then mv ".deps/frc_13.Tpo" ".deps/frc_13.Plo"; \
+	else rm -f ".deps/frc_13.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_14.lo -MD -MP -MF ".deps/frc_14.Tpo" \
+	  -c -o frc_14.lo `test -f 'frc_14.c' || echo './'`frc_14.c; \
+	then mv ".deps/frc_14.Tpo" ".deps/frc_14.Plo"; \
+	else rm -f ".deps/frc_14.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_15.lo -MD -MP -MF ".deps/frc_15.Tpo" \
+	  -c -o frc_15.lo `test -f 'frc_15.c' || echo './'`frc_15.c; \
+	then mv ".deps/frc_15.Tpo" ".deps/frc_15.Plo"; \
+	else rm -f ".deps/frc_15.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_16.lo -MD -MP -MF ".deps/frc_16.Tpo" \
+	  -c -o frc_16.lo `test -f 'frc_16.c' || echo './'`frc_16.c; \
+	then mv ".deps/frc_16.Tpo" ".deps/frc_16.Plo"; \
+	else rm -f ".deps/frc_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_32.lo -MD -MP -MF ".deps/frc_32.Tpo" \
+	  -c -o frc_32.lo `test -f 'frc_32.c' || echo './'`frc_32.c; \
+	then mv ".deps/frc_32.Tpo" ".deps/frc_32.Plo"; \
+	else rm -f ".deps/frc_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_64.lo -MD -MP -MF ".deps/frc_64.Tpo" \
+	  -c -o frc_64.lo `test -f 'frc_64.c' || echo './'`frc_64.c; \
+	then mv ".deps/frc_64.Tpo" ".deps/frc_64.Plo"; \
+	else rm -f ".deps/frc_64.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT frc_128.lo -MD -MP -MF ".deps/frc_128.Tpo" \
+	  -c -o frc_128.lo `test -f 'frc_128.c' || echo './'`frc_128.c; \
+	then mv ".deps/frc_128.Tpo" ".deps/frc_128.Plo"; \
+	else rm -f ".deps/frc_128.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_2.lo -MD -MP -MF ".deps/fhf_2.Tpo" \
+	  -c -o fhf_2.lo `test -f 'fhf_2.c' || echo './'`fhf_2.c; \
+	then mv ".deps/fhf_2.Tpo" ".deps/fhf_2.Plo"; \
+	else rm -f ".deps/fhf_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_3.lo -MD -MP -MF ".deps/fhf_3.Tpo" \
+	  -c -o fhf_3.lo `test -f 'fhf_3.c' || echo './'`fhf_3.c; \
+	then mv ".deps/fhf_3.Tpo" ".deps/fhf_3.Plo"; \
+	else rm -f ".deps/fhf_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_4.lo -MD -MP -MF ".deps/fhf_4.Tpo" \
+	  -c -o fhf_4.lo `test -f 'fhf_4.c' || echo './'`fhf_4.c; \
+	then mv ".deps/fhf_4.Tpo" ".deps/fhf_4.Plo"; \
+	else rm -f ".deps/fhf_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_5.lo -MD -MP -MF ".deps/fhf_5.Tpo" \
+	  -c -o fhf_5.lo `test -f 'fhf_5.c' || echo './'`fhf_5.c; \
+	then mv ".deps/fhf_5.Tpo" ".deps/fhf_5.Plo"; \
+	else rm -f ".deps/fhf_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_6.lo -MD -MP -MF ".deps/fhf_6.Tpo" \
+	  -c -o fhf_6.lo `test -f 'fhf_6.c' || echo './'`fhf_6.c; \
+	then mv ".deps/fhf_6.Tpo" ".deps/fhf_6.Plo"; \
+	else rm -f ".deps/fhf_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_7.lo -MD -MP -MF ".deps/fhf_7.Tpo" \
+	  -c -o fhf_7.lo `test -f 'fhf_7.c' || echo './'`fhf_7.c; \
+	then mv ".deps/fhf_7.Tpo" ".deps/fhf_7.Plo"; \
+	else rm -f ".deps/fhf_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_8.lo -MD -MP -MF ".deps/fhf_8.Tpo" \
+	  -c -o fhf_8.lo `test -f 'fhf_8.c' || echo './'`fhf_8.c; \
+	then mv ".deps/fhf_8.Tpo" ".deps/fhf_8.Plo"; \
+	else rm -f ".deps/fhf_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_9.lo -MD -MP -MF ".deps/fhf_9.Tpo" \
+	  -c -o fhf_9.lo `test -f 'fhf_9.c' || echo './'`fhf_9.c; \
+	then mv ".deps/fhf_9.Tpo" ".deps/fhf_9.Plo"; \
+	else rm -f ".deps/fhf_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_10.lo -MD -MP -MF ".deps/fhf_10.Tpo" \
+	  -c -o fhf_10.lo `test -f 'fhf_10.c' || echo './'`fhf_10.c; \
+	then mv ".deps/fhf_10.Tpo" ".deps/fhf_10.Plo"; \
+	else rm -f ".deps/fhf_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_16.lo -MD -MP -MF ".deps/fhf_16.Tpo" \
+	  -c -o fhf_16.lo `test -f 'fhf_16.c' || echo './'`fhf_16.c; \
+	then mv ".deps/fhf_16.Tpo" ".deps/fhf_16.Plo"; \
+	else rm -f ".deps/fhf_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhf_32.lo -MD -MP -MF ".deps/fhf_32.Tpo" \
+	  -c -o fhf_32.lo `test -f 'fhf_32.c' || echo './'`fhf_32.c; \
+	then mv ".deps/fhf_32.Tpo" ".deps/fhf_32.Plo"; \
+	else rm -f ".deps/fhf_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_1.lo -MD -MP -MF ".deps/fcr_1.Tpo" \
+	  -c -o fcr_1.lo `test -f 'fcr_1.c' || echo './'`fcr_1.c; \
+	then mv ".deps/fcr_1.Tpo" ".deps/fcr_1.Plo"; \
+	else rm -f ".deps/fcr_1.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_2.lo -MD -MP -MF ".deps/fcr_2.Tpo" \
+	  -c -o fcr_2.lo `test -f 'fcr_2.c' || echo './'`fcr_2.c; \
+	then mv ".deps/fcr_2.Tpo" ".deps/fcr_2.Plo"; \
+	else rm -f ".deps/fcr_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_3.lo -MD -MP -MF ".deps/fcr_3.Tpo" \
+	  -c -o fcr_3.lo `test -f 'fcr_3.c' || echo './'`fcr_3.c; \
+	then mv ".deps/fcr_3.Tpo" ".deps/fcr_3.Plo"; \
+	else rm -f ".deps/fcr_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_4.lo -MD -MP -MF ".deps/fcr_4.Tpo" \
+	  -c -o fcr_4.lo `test -f 'fcr_4.c' || echo './'`fcr_4.c; \
+	then mv ".deps/fcr_4.Tpo" ".deps/fcr_4.Plo"; \
+	else rm -f ".deps/fcr_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_5.lo -MD -MP -MF ".deps/fcr_5.Tpo" \
+	  -c -o fcr_5.lo `test -f 'fcr_5.c' || echo './'`fcr_5.c; \
+	then mv ".deps/fcr_5.Tpo" ".deps/fcr_5.Plo"; \
+	else rm -f ".deps/fcr_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_6.lo -MD -MP -MF ".deps/fcr_6.Tpo" \
+	  -c -o fcr_6.lo `test -f 'fcr_6.c' || echo './'`fcr_6.c; \
+	then mv ".deps/fcr_6.Tpo" ".deps/fcr_6.Plo"; \
+	else rm -f ".deps/fcr_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_7.lo -MD -MP -MF ".deps/fcr_7.Tpo" \
+	  -c -o fcr_7.lo `test -f 'fcr_7.c' || echo './'`fcr_7.c; \
+	then mv ".deps/fcr_7.Tpo" ".deps/fcr_7.Plo"; \
+	else rm -f ".deps/fcr_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_8.lo -MD -MP -MF ".deps/fcr_8.Tpo" \
+	  -c -o fcr_8.lo `test -f 'fcr_8.c' || echo './'`fcr_8.c; \
+	then mv ".deps/fcr_8.Tpo" ".deps/fcr_8.Plo"; \
+	else rm -f ".deps/fcr_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_9.lo -MD -MP -MF ".deps/fcr_9.Tpo" \
+	  -c -o fcr_9.lo `test -f 'fcr_9.c' || echo './'`fcr_9.c; \
+	then mv ".deps/fcr_9.Tpo" ".deps/fcr_9.Plo"; \
+	else rm -f ".deps/fcr_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_10.lo -MD -MP -MF ".deps/fcr_10.Tpo" \
+	  -c -o fcr_10.lo `test -f 'fcr_10.c' || echo './'`fcr_10.c; \
+	then mv ".deps/fcr_10.Tpo" ".deps/fcr_10.Plo"; \
+	else rm -f ".deps/fcr_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_11.lo -MD -MP -MF ".deps/fcr_11.Tpo" \
+	  -c -o fcr_11.lo `test -f 'fcr_11.c' || echo './'`fcr_11.c; \
+	then mv ".deps/fcr_11.Tpo" ".deps/fcr_11.Plo"; \
+	else rm -f ".deps/fcr_11.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_12.lo -MD -MP -MF ".deps/fcr_12.Tpo" \
+	  -c -o fcr_12.lo `test -f 'fcr_12.c' || echo './'`fcr_12.c; \
+	then mv ".deps/fcr_12.Tpo" ".deps/fcr_12.Plo"; \
+	else rm -f ".deps/fcr_12.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_13.lo -MD -MP -MF ".deps/fcr_13.Tpo" \
+	  -c -o fcr_13.lo `test -f 'fcr_13.c' || echo './'`fcr_13.c; \
+	then mv ".deps/fcr_13.Tpo" ".deps/fcr_13.Plo"; \
+	else rm -f ".deps/fcr_13.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_14.lo -MD -MP -MF ".deps/fcr_14.Tpo" \
+	  -c -o fcr_14.lo `test -f 'fcr_14.c' || echo './'`fcr_14.c; \
+	then mv ".deps/fcr_14.Tpo" ".deps/fcr_14.Plo"; \
+	else rm -f ".deps/fcr_14.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_15.lo -MD -MP -MF ".deps/fcr_15.Tpo" \
+	  -c -o fcr_15.lo `test -f 'fcr_15.c' || echo './'`fcr_15.c; \
+	then mv ".deps/fcr_15.Tpo" ".deps/fcr_15.Plo"; \
+	else rm -f ".deps/fcr_15.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_16.lo -MD -MP -MF ".deps/fcr_16.Tpo" \
+	  -c -o fcr_16.lo `test -f 'fcr_16.c' || echo './'`fcr_16.c; \
+	then mv ".deps/fcr_16.Tpo" ".deps/fcr_16.Plo"; \
+	else rm -f ".deps/fcr_16.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_32.lo -MD -MP -MF ".deps/fcr_32.Tpo" \
+	  -c -o fcr_32.lo `test -f 'fcr_32.c' || echo './'`fcr_32.c; \
+	then mv ".deps/fcr_32.Tpo" ".deps/fcr_32.Plo"; \
+	else rm -f ".deps/fcr_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_64.lo -MD -MP -MF ".deps/fcr_64.Tpo" \
+	  -c -o fcr_64.lo `test -f 'fcr_64.c' || echo './'`fcr_64.c; \
+	then mv ".deps/fcr_64.Tpo" ".deps/fcr_64.Plo"; \
+	else rm -f ".deps/fcr_64.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fcr_128.lo -MD -MP -MF ".deps/fcr_128.Tpo" \
+	  -c -o fcr_128.lo `test -f 'fcr_128.c' || echo './'`fcr_128.c; \
+	then mv ".deps/fcr_128.Tpo" ".deps/fcr_128.Plo"; \
+	else rm -f ".deps/fcr_128.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_2.lo -MD -MP -MF ".deps/fhb_2.Tpo" \
+	  -c -o fhb_2.lo `test -f 'fhb_2.c' || echo './'`fhb_2.c; \
+	then mv ".deps/fhb_2.Tpo" ".deps/fhb_2.Plo"; \
+	else rm -f ".deps/fhb_2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_3.lo -MD -MP -MF ".deps/fhb_3.Tpo" \
+	  -c -o fhb_3.lo `test -f 'fhb_3.c' || echo './'`fhb_3.c; \
+	then mv ".deps/fhb_3.Tpo" ".deps/fhb_3.Plo"; \
+	else rm -f ".deps/fhb_3.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_4.lo -MD -MP -MF ".deps/fhb_4.Tpo" \
+	  -c -o fhb_4.lo `test -f 'fhb_4.c' || echo './'`fhb_4.c; \
+	then mv ".deps/fhb_4.Tpo" ".deps/fhb_4.Plo"; \
+	else rm -f ".deps/fhb_4.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_5.lo -MD -MP -MF ".deps/fhb_5.Tpo" \
+	  -c -o fhb_5.lo `test -f 'fhb_5.c' || echo './'`fhb_5.c; \
+	then mv ".deps/fhb_5.Tpo" ".deps/fhb_5.Plo"; \
+	else rm -f ".deps/fhb_5.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_6.lo -MD -MP -MF ".deps/fhb_6.Tpo" \
+	  -c -o fhb_6.lo `test -f 'fhb_6.c' || echo './'`fhb_6.c; \
+	then mv ".deps/fhb_6.Tpo" ".deps/fhb_6.Plo"; \
+	else rm -f ".deps/fhb_6.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_7.lo -MD -MP -MF ".deps/fhb_7.Tpo" \
+	  -c -o fhb_7.lo `test -f 'fhb_7.c' || echo './'`fhb_7.c; \
+	then mv ".deps/fhb_7.Tpo" ".deps/fhb_7.Plo"; \
+	else rm -f ".deps/fhb_7.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_8.lo -MD -MP -MF ".deps/fhb_8.Tpo" \
+	  -c -o fhb_8.lo `test -f 'fhb_8.c' || echo './'`fhb_8.c; \
+	then mv ".deps/fhb_8.Tpo" ".deps/fhb_8.Plo"; \
+	else rm -f ".deps/fhb_8.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_9.lo -MD -MP -MF ".deps/fhb_9.Tpo" \
+	  -c -o fhb_9.lo `test -f 'fhb_9.c' || echo './'`fhb_9.c; \
+	then mv ".deps/fhb_9.Tpo" ".deps/fhb_9.Plo"; \
+	else rm -f ".deps/fhb_9.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_10.lo -MD -MP -MF ".deps/fhb_10.Tpo" \
+	  -c -o fhb_10.lo `test -f 'fhb_10.c' || echo './'`fhb_10.c; \
+	then mv ".deps/fhb_10.Tpo" ".deps/fhb_10.Plo"; \
+	else rm -f ".deps/fhb_10.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_16.lo -MD -MP -MF ".deps/fhb_16.Tpo" \
+	  -c -o fhb_16.lo `test -f 'fhb_16.c' || echo './'`fhb_16.c; \
+	then mv ".deps/fhb_16.Tpo" ".deps/fhb_16.Plo"; \
+	else rm -f ".deps/fhb_16.Tpo"; exit 1; \
+	fi
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_2.lo -MD -MP -MF .deps/frc_2.Tpo -c frc_2.c  -fno-common -DPIC -o frc_2.o
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT fhb_32.lo -MD -MP -MF ".deps/fhb_32.Tpo" \
+	  -c -o fhb_32.lo `test -f 'fhb_32.c' || echo './'`fhb_32.c; \
+	then mv ".deps/fhb_32.Tpo" ".deps/fhb_32.Plo"; \
+	else rm -f ".deps/fhb_32.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rconfig.lo -MD -MP -MF ".deps/rconfig.Tpo" \
+	  -c -o rconfig.lo `test -f 'rconfig.c' || echo './'`rconfig.c; \
+	then mv ".deps/rconfig.Tpo" ".deps/rconfig.Plo"; \
+	else rm -f ".deps/rconfig.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rplanner.lo -MD -MP -MF ".deps/rplanner.Tpo" \
+	  -c -o rplanner.lo `test -f 'rplanner.c' || echo './'`rplanner.c; \
+	then mv ".deps/rplanner.Tpo" ".deps/rplanner.Plo"; \
+	else rm -f ".deps/rplanner.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rexec.lo -MD -MP -MF ".deps/rexec.Tpo" \
+	  -c -o rexec.lo `test -f 'rexec.c' || echo './'`rexec.c; \
+	then mv ".deps/rexec.Tpo" ".deps/rexec.Plo"; \
+	else rm -f ".deps/rexec.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rexec2.lo -MD -MP -MF ".deps/rexec2.Tpo" \
+	  -c -o rexec2.lo `test -f 'rexec2.c' || echo './'`rexec2.c; \
+	then mv ".deps/rexec2.Tpo" ".deps/rexec2.Plo"; \
+	else rm -f ".deps/rexec2.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rfftwnd.lo -MD -MP -MF ".deps/rfftwnd.Tpo" \
+	  -c -o rfftwnd.lo `test -f 'rfftwnd.c' || echo './'`rfftwnd.c; \
+	then mv ".deps/rfftwnd.Tpo" ".deps/rfftwnd.Plo"; \
+	else rm -f ".deps/rfftwnd.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rgeneric.lo -MD -MP -MF ".deps/rgeneric.Tpo" \
+	  -c -o rgeneric.lo `test -f 'rgeneric.c' || echo './'`rgeneric.c; \
+	then mv ".deps/rgeneric.Tpo" ".deps/rgeneric.Plo"; \
+	else rm -f ".deps/rgeneric.Tpo"; exit 1; \
+	fi
+if /bin/sh ../libtool --mode=compile cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I.     -MT rfftwf77.lo -MD -MP -MF ".deps/rfftwf77.Tpo" \
+	  -c -o rfftwf77.lo `test -f 'rfftwf77.c' || echo './'`rfftwf77.c; \
+	then mv ".deps/rfftwf77.Tpo" ".deps/rfftwf77.Plo"; \
+	else rm -f ".deps/rfftwf77.Tpo"; exit 1; \
+	fi
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_1.lo -MD -MP -MF .deps/frc_1.Tpo -c frc_1.c  -fno-common -DPIC -o frc_1.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_5.lo -MD -MP -MF .deps/frc_5.Tpo -c frc_5.c  -fno-common -DPIC -o frc_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_8.lo -MD -MP -MF .deps/frc_8.Tpo -c frc_8.c  -fno-common -DPIC -o frc_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_9.lo -MD -MP -MF .deps/frc_9.Tpo -c frc_9.c  -fno-common -DPIC -o frc_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_6.lo -MD -MP -MF .deps/frc_6.Tpo -c frc_6.c  -fno-common -DPIC -o frc_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_10.lo -MD -MP -MF .deps/frc_10.Tpo -c frc_10.c  -fno-common -DPIC -o frc_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_4.lo -MD -MP -MF .deps/frc_4.Tpo -c frc_4.c  -fno-common -DPIC -o frc_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_7.lo -MD -MP -MF .deps/frc_7.Tpo -c frc_7.c  -fno-common -DPIC -o frc_7.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_3.lo -MD -MP -MF .deps/frc_3.Tpo -c frc_3.c  -fno-common -DPIC -o frc_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_11.lo -MD -MP -MF .deps/frc_11.Tpo -c frc_11.c  -fno-common -DPIC -o frc_11.o
+echo timestamp > frc_8.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_32.lo -MD -MP -MF .deps/fhf_32.Tpo -c fhf_32.c  -fno-common -DPIC -o fhf_32.o
+echo timestamp > frc_3.lo
+echo timestamp > frc_1.lo
+echo timestamp > frc_10.lo
+echo timestamp > frc_5.lo
+echo timestamp > frc_4.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_13.lo -MD -MP -MF .deps/frc_13.Tpo -c frc_13.c  -fno-common -DPIC -o frc_13.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_12.lo -MD -MP -MF .deps/frc_12.Tpo -c frc_12.c  -fno-common -DPIC -o frc_12.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_64.lo -MD -MP -MF .deps/frc_64.Tpo -c frc_64.c  -fno-common -DPIC -o frc_64.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_16.lo -MD -MP -MF .deps/frc_16.Tpo -c frc_16.c  -fno-common -DPIC -o frc_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_14.lo -MD -MP -MF .deps/frc_14.Tpo -c frc_14.c  -fno-common -DPIC -o frc_14.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_5.lo -MD -MP -MF .deps/fcr_5.Tpo -c fcr_5.c  -fno-common -DPIC -o fcr_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_32.lo -MD -MP -MF .deps/frc_32.Tpo -c frc_32.c  -fno-common -DPIC -o frc_32.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_15.lo -MD -MP -MF .deps/frc_15.Tpo -c frc_15.c  -fno-common -DPIC -o frc_15.o
+echo timestamp > frc_6.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_4.lo -MD -MP -MF .deps/fhf_4.Tpo -c fhf_4.c  -fno-common -DPIC -o fhf_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_2.lo -MD -MP -MF .deps/fcr_2.Tpo -c fcr_2.c  -fno-common -DPIC -o fcr_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_9.lo -MD -MP -MF .deps/fhf_9.Tpo -c fhf_9.c  -fno-common -DPIC -o fhf_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_3.lo -MD -MP -MF .deps/fhf_3.Tpo -c fhf_3.c  -fno-common -DPIC -o fhf_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_8.lo -MD -MP -MF .deps/fhf_8.Tpo -c fhf_8.c  -fno-common -DPIC -o fhf_8.o
+echo timestamp > frc_7.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT frc_128.lo -MD -MP -MF .deps/frc_128.Tpo -c frc_128.c  -fno-common -DPIC -o frc_128.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_10.lo -MD -MP -MF .deps/fhf_10.Tpo -c fhf_10.c  -fno-common -DPIC -o fhf_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_6.lo -MD -MP -MF .deps/fhf_6.Tpo -c fhf_6.c  -fno-common -DPIC -o fhf_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_3.lo -MD -MP -MF .deps/fcr_3.Tpo -c fcr_3.c  -fno-common -DPIC -o fcr_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_16.lo -MD -MP -MF .deps/fhf_16.Tpo -c fhf_16.c  -fno-common -DPIC -o fhf_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_1.lo -MD -MP -MF .deps/fcr_1.Tpo -c fcr_1.c  -fno-common -DPIC -o fcr_1.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_4.lo -MD -MP -MF .deps/fcr_4.Tpo -c fcr_4.c  -fno-common -DPIC -o fcr_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_5.lo -MD -MP -MF .deps/fhf_5.Tpo -c fhf_5.c  -fno-common -DPIC -o fhf_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_2.lo -MD -MP -MF .deps/fhf_2.Tpo -c fhf_2.c  -fno-common -DPIC -o fhf_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhf_7.lo -MD -MP -MF .deps/fhf_7.Tpo -c fhf_7.c  -fno-common -DPIC -o fhf_7.o
+echo timestamp > frc_2.lo
+echo timestamp > frc_9.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_4.lo -MD -MP -MF .deps/fhb_4.Tpo -c fhb_4.c  -fno-common -DPIC -o fhb_4.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_6.lo -MD -MP -MF .deps/fhb_6.Tpo -c fhb_6.c  -fno-common -DPIC -o fhb_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_15.lo -MD -MP -MF .deps/fcr_15.Tpo -c fcr_15.c  -fno-common -DPIC -o fcr_15.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_14.lo -MD -MP -MF .deps/fcr_14.Tpo -c fcr_14.c  -fno-common -DPIC -o fcr_14.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_2.lo -MD -MP -MF .deps/fhb_2.Tpo -c fhb_2.c  -fno-common -DPIC -o fhb_2.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_128.lo -MD -MP -MF .deps/fcr_128.Tpo -c fcr_128.c  -fno-common -DPIC -o fcr_128.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_64.lo -MD -MP -MF .deps/fcr_64.Tpo -c fcr_64.c  -fno-common -DPIC -o fcr_64.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_6.lo -MD -MP -MF .deps/fcr_6.Tpo -c fcr_6.c  -fno-common -DPIC -o fcr_6.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_8.lo -MD -MP -MF .deps/fcr_8.Tpo -c fcr_8.c  -fno-common -DPIC -o fcr_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_11.lo -MD -MP -MF .deps/fcr_11.Tpo -c fcr_11.c  -fno-common -DPIC -o fcr_11.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_13.lo -MD -MP -MF .deps/fcr_13.Tpo -c fcr_13.c  -fno-common -DPIC -o fcr_13.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_12.lo -MD -MP -MF .deps/fcr_12.Tpo -c fcr_12.c  -fno-common -DPIC -o fcr_12.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_10.lo -MD -MP -MF .deps/fcr_10.Tpo -c fcr_10.c  -fno-common -DPIC -o fcr_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_9.lo -MD -MP -MF .deps/fcr_9.Tpo -c fcr_9.c  -fno-common -DPIC -o fcr_9.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_16.lo -MD -MP -MF .deps/fcr_16.Tpo -c fcr_16.c  -fno-common -DPIC -o fcr_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_32.lo -MD -MP -MF .deps/fcr_32.Tpo -c fcr_32.c  -fno-common -DPIC -o fcr_32.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_3.lo -MD -MP -MF .deps/fhb_3.Tpo -c fhb_3.c  -fno-common -DPIC -o fhb_3.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fcr_7.lo -MD -MP -MF .deps/fcr_7.Tpo -c fcr_7.c  -fno-common -DPIC -o fcr_7.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_5.lo -MD -MP -MF .deps/fhb_5.Tpo -c fhb_5.c  -fno-common -DPIC -o fhb_5.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_7.lo -MD -MP -MF .deps/fhb_7.Tpo -c fhb_7.c  -fno-common -DPIC -o fhb_7.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_10.lo -MD -MP -MF .deps/fhb_10.Tpo -c fhb_10.c  -fno-common -DPIC -o fhb_10.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_8.lo -MD -MP -MF .deps/fhb_8.Tpo -c fhb_8.c  -fno-common -DPIC -o fhb_8.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_16.lo -MD -MP -MF .deps/fhb_16.Tpo -c fhb_16.c  -fno-common -DPIC -o fhb_16.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_9.lo -MD -MP -MF .deps/fhb_9.Tpo -c fhb_9.c  -fno-common -DPIC -o fhb_9.o
+echo timestamp > frc_11.lo
+echo timestamp > fcr_13.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rplanner.lo -MD -MP -MF .deps/rplanner.Tpo -c rplanner.c  -fno-common -DPIC -o rplanner.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rgeneric.lo -MD -MP -MF .deps/rgeneric.Tpo -c rgeneric.c  -fno-common -DPIC -o rgeneric.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rfftwf77.lo -MD -MP -MF .deps/rfftwf77.Tpo -c rfftwf77.c  -fno-common -DPIC -o rfftwf77.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT fhb_32.lo -MD -MP -MF .deps/fhb_32.Tpo -c fhb_32.c  -fno-common -DPIC -o fhb_32.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rexec2.lo -MD -MP -MF .deps/rexec2.Tpo -c rexec2.c  -fno-common -DPIC -o rexec2.o
+echo timestamp > frc_13.lo
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rconfig.lo -MD -MP -MF .deps/rconfig.Tpo -c rconfig.c  -fno-common -DPIC -o rconfig.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rfftwnd.lo -MD -MP -MF .deps/rfftwnd.Tpo -c rfftwnd.c  -fno-common -DPIC -o rfftwnd.o
+cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I. -MT rexec.lo -MD -MP -MF .deps/rexec.Tpo -c rexec.c  -fno-common -DPIC -o rexec.o
+echo timestamp > frc_14.lo
+echo timestamp > fcr_3.lo
+echo timestamp > fhf_2.lo
+echo timestamp > fcr_1.lo
+echo timestamp > fcr_2.lo
+echo timestamp > fcr_5.lo
+echo timestamp > frc_16.lo
+echo timestamp > fcr_4.lo
+echo timestamp > fcr_16.lo
+echo timestamp > fcr_15.lo
+echo timestamp > fhf_4.lo
+echo timestamp > frc_32.lo
+echo timestamp > fcr_11.lo
+                           echo timestamp > fhb_3.lo
+echo timestamp > fhb_4.lo
+echo timestamp > frc_12.lo
+echo timestamp > fhb_2.lo
+echo timestamp > fcr_7.lo
+echo timestamp > fhf_6.lo
+echo timestamp > fhf_8.lo
+lo
+                          echo timestamp > fhb_5.lo
+echo timestamp > fcr_10.lo
+echo timestamp > fhf_3.lo
+echo timestamp > fhf_9.lo
+echo timestamp > fcr_8.lo
+echo timestamp > rconfig.lo
+echo timestamp > frc_15.lo
+echo timestamp > fhf_10.lo
+echo timestamp > fhf_5.lo
+echo timestamp > fcr_9.lo
+echo timestamp > fcr_6.lo
+echo timestamp > frc_64.lo
+echo timestamp > fcr_14.lo
+echo timestamp > fhf_7.lo
+                          echo timestamp > fcr_32.lo
+echo timestamp > fhf_16.lo
+echo timestamp > fhb_8.lo
+echo timestamp > fhb_9.lo
+echo timestamp > rgeneric.lo
+echo timestamp > fhb_10.lo
+                          echo timestamp > fcr_64.lo
+echo timestamp > fhf_32.lo
+echo timestamp > rexec.lo
+echo timestamp > rplanner.lo
+echo timestamp > fhb_16.lo
+echo timestamp > rexec2.lo
+echo timestamp > rfftwnd.lo
+echo timestamp > fcr_128.lo
+echo timestamp > frc_128.lo
+echo timestamp > fhb_32.lo
+/bin/sh ../libtool --mode=link cc     -o librfftw.la -rpath /Users/lsamoylv/WPG/build/lib -version-info 2:7:0 frc_1.lo frc_2.lo frc_3.lo frc_4.lo frc_5.lo frc_6.lo frc_7.lo frc_8.lo frc_9.lo frc_10.lo frc_11.lo frc_12.lo frc_13.lo frc_14.lo frc_15.lo frc_16.lo frc_32.lo frc_64.lo frc_128.lo fhf_2.lo fhf_3.lo fhf_4.lo fhf_5.lo fhf_6.lo fhf_7.lo fhf_8.lo fhf_9.lo fhf_10.lo fhf_16.lo fhf_32.lo fcr_1.lo fcr_2.lo fcr_3.lo fcr_4.lo fcr_5.lo fcr_6.lo fcr_7.lo fcr_8.lo fcr_9.lo fcr_10.lo fcr_11.lo fcr_12.lo fcr_13.lo fcr_14.lo fcr_15.lo fcr_16.lo fcr_32.lo fcr_64.lo fcr_128.lo fhb_2.lo fhb_3.lo fhb_4.lo fhb_5.lo fhb_6.lo fhb_7.lo fhb_8.lo fhb_9.lo fhb_10.lo fhb_16.lo fhb_32.lo rconfig.lo rplanner.lo rexec.lo rexec2.lo rfftwnd.lo rgeneric.lo rfftwf77.lo  -lm 
+mkdir .libs
+rm -fr .libs/librfftw.la .libs/librfftw.* .libs/librfftw.*
+ar cru .libs/librfftw.a  frc_1.o frc_2.o frc_3.o frc_4.o frc_5.o frc_6.o frc_7.o frc_8.o frc_9.o frc_10.o frc_11.o frc_12.o frc_13.o frc_14.o frc_15.o frc_16.o frc_32.o frc_64.o frc_128.o fhf_2.o fhf_3.o fhf_4.o fhf_5.o fhf_6.o fhf_7.o fhf_8.o fhf_9.o fhf_10.o fhf_16.o fhf_32.o fcr_1.o fcr_2.o fcr_3.o fcr_4.o fcr_5.o fcr_6.o fcr_7.o fcr_8.o fcr_9.o fcr_10.o fcr_11.o fcr_12.o fcr_13.o fcr_14.o fcr_15.o fcr_16.o fcr_32.o fcr_64.o fcr_128.o fhb_2.o fhb_3.o fhb_4.o fhb_5.o fhb_6.o fhb_7.o fhb_8.o fhb_9.o fhb_10.o fhb_16.o fhb_32.o rconfig.o rplanner.o rexec.o rexec2.o rfftwnd.o rgeneric.o rfftwf77.o 
+ranlib .libs/librfftw.a
+creating librfftw.la
+(cd .libs && rm -f librfftw.la && ln -s ../librfftw.la librfftw.la)
+Making all in tests
+if cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I./../rfftw     -MT fftw_test.o -MD -MP -MF ".deps/fftw_test.Tpo" \
+	  -c -o fftw_test.o `test -f 'fftw_test.c' || echo './'`fftw_test.c; \
+	then mv ".deps/fftw_test.Tpo" ".deps/fftw_test.Po"; \
+	else rm -f ".deps/fftw_test.Tpo"; exit 1; \
+	fi
+if cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I./../rfftw     -MT test_main.o -MD -MP -MF ".deps/test_main.Tpo" \
+	  -c -o test_main.o `test -f 'test_main.c' || echo './'`test_main.c; \
+	then mv ".deps/test_main.Tpo" ".deps/test_main.Po"; \
+	else rm -f ".deps/test_main.Tpo"; exit 1; \
+	fi
+if cc -DHAVE_CONFIG_H -I. -I. -I../fftw -I../fftw -I./../fftw -I./../rfftw     -MT rfftw_test.o -MD -MP -MF ".deps/rfftw_test.Tpo" \
+	  -c -o rfftw_test.o `test -f 'rfftw_test.c' || echo './'`rfftw_test.c; \
+	then mv ".deps/rfftw_test.Tpo" ".deps/rfftw_test.Po"; \
+	else rm -f ".deps/rfftw_test.Tpo"; exit 1; \
+	fi
+/bin/sh ../libtool --mode=link cc     -o rfftw_test  rfftw_test.o test_main.o ../rfftw/librfftw.la ../fftw/libfftw.la -lm 
+/bin/sh ../libtool --mode=link cc     -o fftw_test  fftw_test.o test_main.o ../fftw/libfftw.la -lm 
+mkdir .libs
+mkdir .libs
+cc -o fftw_test fftw_test.o test_main.o  ../fftw/.libs/libfftw.a -lm
+cc -o rfftw_test rfftw_test.o test_main.o  ../rfftw/.libs/librfftw.a ../fftw/.libs/libfftw.a -lm
+Making all in doc
+make[3]: Nothing to be done for `all'.
+Making all in threads
+make[3]: Nothing to be done for `all'.
+Making all in mpi
+make[3]: Nothing to be done for `all'.
+make[3]: Nothing to be done for `all-am'.
+Making install in fftw
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/lib
+mkdir -p -- /Users/lsamoylv/WPG/build/lib
+ /bin/sh ../libtool --mode=install /usr/bin/install -c  libfftw.la /Users/lsamoylv/WPG/build/lib/libfftw.la
+/usr/bin/install -c .libs/libfftw.lai /Users/lsamoylv/WPG/build/lib/libfftw.la
+/usr/bin/install -c .libs/libfftw.a /Users/lsamoylv/WPG/build/lib/libfftw.a
+ranlib /Users/lsamoylv/WPG/build/lib/libfftw.a
+chmod 644 /Users/lsamoylv/WPG/build/lib/libfftw.a
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /Users/lsamoylv/WPG/build/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `DYLD_LIBRARY_PATH' environment variable
+     during execution
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/include
+mkdir -p -- /Users/lsamoylv/WPG/build/include
+ /usr/bin/install -c -m 644 fftw.h /Users/lsamoylv/WPG/build/include/fftw.h
+Making install in rfftw
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/lib
+ /bin/sh ../libtool --mode=install /usr/bin/install -c  librfftw.la /Users/lsamoylv/WPG/build/lib/librfftw.la
+/usr/bin/install -c .libs/librfftw.lai /Users/lsamoylv/WPG/build/lib/librfftw.la
+/usr/bin/install -c .libs/librfftw.a /Users/lsamoylv/WPG/build/lib/librfftw.a
+ranlib /Users/lsamoylv/WPG/build/lib/librfftw.a
+chmod 644 /Users/lsamoylv/WPG/build/lib/librfftw.a
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /Users/lsamoylv/WPG/build/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `DYLD_LIBRARY_PATH' environment variable
+     during execution
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/include
+ /usr/bin/install -c -m 644 rfftw.h /Users/lsamoylv/WPG/build/include/rfftw.h
+Making install in tests
+make[4]: Nothing to be done for `install-exec-am'.
+make[4]: Nothing to be done for `install-data-am'.
+Making install in doc
+make[4]: Nothing to be done for `install-exec-am'.
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/info
+mkdir -p -- /Users/lsamoylv/WPG/build/info
+ /usr/bin/install -c -m 644 ./fftw.info /Users/lsamoylv/WPG/build/info/fftw.info
+ /usr/bin/install -c -m 644 ./fftw.info-1 /Users/lsamoylv/WPG/build/info/fftw.info-1
+ /usr/bin/install -c -m 644 ./fftw.info-2 /Users/lsamoylv/WPG/build/info/fftw.info-2
+ /usr/bin/install -c -m 644 ./fftw.info-3 /Users/lsamoylv/WPG/build/info/fftw.info-3
+ /usr/bin/install -c -m 644 ./fftw.info-4 /Users/lsamoylv/WPG/build/info/fftw.info-4
+ /usr/bin/install -c -m 644 ./fftw.info-5 /Users/lsamoylv/WPG/build/info/fftw.info-5
+ install-info --info-dir=/Users/lsamoylv/WPG/build/info /Users/lsamoylv/WPG/build/info/fftw.info
+Making install in threads
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/lib
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/include
+Making install in mpi
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/lib
+/bin/sh ../mkinstalldirs /Users/lsamoylv/WPG/build/include
+make[4]: Nothing to be done for `install-exec-am'.
+make[4]: Nothing to be done for `install-data-am'.
+wget --no-check-certificate -nc -O /Users/lsamoylv/WPG/build/sources/srw.zip https://github.com/buzmakov/SRW/archive/80c89e0961965c9d77d6f2f623a4c3f2c2302a5d.zip; echo 'Done'
+Done
+unzip -o /Users/lsamoylv/WPG/build/sources/srw.zip -d /Users/lsamoylv/WPG/build/tmp
+Archive:  /Users/lsamoylv/WPG/build/sources/srw.zip
+80c89e0961965c9d77d6f2f623a4c3f2c2302a5d
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/COPYRIGHT.txt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/Makefile  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/README.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/MAC_COMPILE  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/Makefile  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/Makefile.old  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/README  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/client_srwlib_makefile02.linux.old  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/gcc/srwlib_makefile03.linux.old  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/py/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/py/Makefile  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/py/setup.py  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/c/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/c/ReadMe.txt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/c/srwlclient.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/c/stdafx.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/c/stdafx.h  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/resource.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srappl.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srappl.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srcligor.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srcligor.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigintr.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigintr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigintr.r  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigintr.rc  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigintw.rc  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigsend.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/igor/srigsend.h  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/python/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/clients/python/srwlpy.cpp  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srclcuti.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srclcuti.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srcradint.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srcradint.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srctrjdt.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srctrjdt.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srebmdat.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sremitpr.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sremitpr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srercode.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srgsnbm.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srgsnbm.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srgtrjdt.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srgtrjdt.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srisosrc.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srisosrc.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmagcnt.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmagcnt.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmagelem.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmagfld.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmagfld.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmatsta.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmatsta.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmemory.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srmlttsk.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srobject.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptang.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptapt.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptapt.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptcnt.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptcnt.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptcryst.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptdrf.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptdrf.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptel2.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptel3.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptelm.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptelm.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptfoc.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptfoc.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptgrat.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptgrat.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptgtr.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptgtr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sropthck.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sropthck.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptmat.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptmat.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptpsh.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptpsh.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptshp.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptshp.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptsmr.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptsmr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptwgr.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptwgr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptzp.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptzp.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptzps.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/sroptzps.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srpersto.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srpersto.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srpowden.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srpowden.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srprdint.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srprdint.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srprgind.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srprgind.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srpropme.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srpropme.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srptrjdt.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srptrjdt.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradinc.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradinc.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradind.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradint.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradint.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradmnp.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradmnp.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradstr.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srradstr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srremflp.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srremflp.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srsase.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srsase.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srsend.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srsend.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srstowig.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srstowig.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srstraux.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srsysuti.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srsysuti.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srthckbm.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srthckbm.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srthckbm2.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srtrjaux.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srtrjaux.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srtrjdat.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srtrjdat.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srtrjdat3d.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srtrjdat3d.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/core/srwfrsmp.h  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/auxparse.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/auxparse.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/objcont.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/objhndl.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/smartptr.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/auxparse/stlstart.h  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/all_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/check.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/diagno.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/esource.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/field.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/incoherent.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/initrun.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/input.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/loadbeam.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/loadrad.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/magfield.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/main.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/math.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/mpi.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/output.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/partsim.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/pushp.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/rpos.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/scan.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/source.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/stepz.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/string.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/tdepend.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/timerec.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_july08/track.c  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/beamcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/cartcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/check.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/diagcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/diagno.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/esource.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/field.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/incoherent.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/initrun.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/input.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/inputcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/iocom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/loadbeam.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/loadrad.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/magfield.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/main.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/math.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/output.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/partsim.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/pushp.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/rpos.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/scan.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/simcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/source.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/stepz.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/string.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/tbunchcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/tdepend.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/timerec.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/track.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/tslipcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/wigcom_com.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genesis/genesis_june05/workspace_com.c  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/cmplxd.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/f2c.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/fftw.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/fftw.h.old  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/fftw.h.orig_win  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmercode.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmfft.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmfft.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmfit.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmfit.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmfunc.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gminterf.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gminterp.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gminterp.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmintrk.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmmeth.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmmeth.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmrand.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmtrans.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmtrans.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmvect.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/ext/genmath/gmvectf.h  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/alphadll.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srentry.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srerror.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srerror.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srigorre.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srinterf.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srw.def  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srwlib.cpp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/src/lib/srwlib.h  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/SRW.sln  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/SRW.v12.suo  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/SRWLClientC.vcxproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/SRWLClientIgor.vcxproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/SRWLClientPython.vcxproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/cpp/vc/SRWLIB.vcxproj  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/Dependency.txt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/ReadMe.txt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example01.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example01_kick_matr.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example02.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example03.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example04.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example05.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example06.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example06_PETRA.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example07.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example08.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example09.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example10.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example11.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_Example12.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_ExampleViewDataFile.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/SRWLIB_ExampleVirtBL_01.py  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/epu49HEtot.dat  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/epu49LVtot.dat  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/epu49cen.dat  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/epu49he_kick_m.dat  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/epu49term1.dat  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_01/epu49term2.dat  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_02/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_02/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_03/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_03/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_04/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_04/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_05/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_05/segmented.dat  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_06/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_06/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_07/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_07/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_08/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_08/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_09/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_09/mirror1.dat  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_10/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_10/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_11/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_11/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_12/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_12/dummy.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_virt_bl_01/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/data_example_virt_bl_01/CHX_HDM_height_prof_1d.dat  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/srwl_bl.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/srwl_uti_cryst.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/srwl_uti_src.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/srwl_util_und.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/srwlib.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/uti_math.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/uti_plot.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/uti_plot_com.py  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/env/work/srw_python/uti_plot_matplotlib.py  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/GlutViewer.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/GlutViewer.lib.old  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/GlutViewer64.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/fftw-2.1.5.tar.gz  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/fftw64_f.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/fftw_f.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/glut32.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/glut64.lib  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._CW8  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._IGOR.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._IgorXOP.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._NamedFIFO.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._PkgInfo  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._VC6  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._VC7  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._VC8  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._VCExtraIncludes.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOP Resource Templates  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOP.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPDataFolderAccess.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPDialogsMac.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPDialogsWin.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPFiles.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPMenus.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPNumericConversion.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPResources.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPStandardHeaders.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPStandardHeaders.r  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPStructureAlignmentReset.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPStructureAlignmentTwoByte.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPSupport.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPSupport.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPSupportMac.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPSupportMac.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPSupportWin.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPSupportWin.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPTypes.r  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPWMWinMacSupport.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPWMWinMacSupport.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPWaveAccess.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPWinMacSupport.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._XOPWindows.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/._Xcode  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/._XOPSupport CFM Data  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/._XOPSupport CFM.Lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/._XOPSupport CFM.mcp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/._XOPSupport Mach Data  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/._XOPSupport Mach.Lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/._XOPSupport Mach.mcp  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/._CWSettingsMacOS.stg  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/._XOPSupport CFM  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/entries  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/prop-base/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/prop-base/._CWSettingsMacOS.stg.svn-base  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/prop-base/._XOPSupport CFM.svn-base  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/prop-base/CWSettingsMacOS.stg.svn-base  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/text-base/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/text-base/._CWSettingsMacOS.stg.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/text-base/._XOPSupport CFM.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/.svn/text-base/CWSettingsMacOS.stg.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/CWSettingsMacOS.stg  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/._TargetDataMacOS.tdt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/entries  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/prop-base/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/prop-base/._TargetDataMacOS.tdt.svn-base  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/prop-base/TargetDataMacOS.tdt.svn-base  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/text-base/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/text-base/._TargetDataMacOS.tdt.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/.svn/text-base/TargetDataMacOS.tdt.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM Data/XOPSupport CFM/TargetDataMacOS.tdt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM.Lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport CFM.mcp  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/._CWSettingsMacOS.stg  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/._XOPSupport Mach  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/entries  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/prop-base/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/prop-base/._CWSettingsMacOS.stg.svn-base  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/prop-base/._XOPSupport Mach.svn-base  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/prop-base/CWSettingsMacOS.stg.svn-base  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/text-base/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/text-base/._CWSettingsMacOS.stg.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/text-base/._XOPSupport Mach.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/.svn/text-base/CWSettingsMacOS.stg.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/CWSettingsMacOS.stg  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/._TargetDataMacOS.tdt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/entries  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/prop-base/
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/prop-base/._TargetDataMacOS.tdt.svn-base  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/prop-base/TargetDataMacOS.tdt.svn-base  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/text-base/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/text-base/._TargetDataMacOS.tdt.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/.svn/text-base/TargetDataMacOS.tdt.svn-base  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach Data/XOPSupport Mach/TargetDataMacOS.tdt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach.Lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/CW8/XOPSupport Mach.mcp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/IGOR.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/IgorXOP.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/NamedFIFO.h  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/PkgInfo  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/._XOPSupport.dsp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/._XOPSupport.dsw  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/._XOPSupport.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/XOPSupport.dsp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/XOPSupport.dsw  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC6/XOPSupport.lib  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/._XOPSupport.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/._XOPSupport.sln  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/._XOPSupport.vcproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/XOPSupport.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/XOPSupport.sln  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC7/XOPSupport.vcproj  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/._XOPSupport.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/._XOPSupport.sln  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/._XOPSupport.vcproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/XOPSupport.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/XOPSupport.sln  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VC8/XOPSupport.vcproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/VCExtraIncludes.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOP Resource Templates  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOP.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPDataFolderAccess.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPDialogsMac.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPDialogsWin.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPFiles.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPMenus.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPNumericConversion.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPResources.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPStandardHeaders.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPStandardHeaders.r  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPStructureAlignmentReset.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPStructureAlignmentTwoByte.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPSupport.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPSupport.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPSupportMac.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPSupportMac.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPSupportWin.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPSupportWin.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPToolkitManual.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPTypes.r  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPWMWinMacSupport.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPWMWinMacSupport.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPWaveAccess.c  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPWinMacSupport.h  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/XOPWindows.c  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/._Exports.exp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/._Note.txt  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/._XOPSupport.xcodeproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/._build  
+ extracting: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/Exports.exp  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/Note.txt  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/XOPSupport.xcodeproj/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/XOPSupport.xcodeproj/._project.pbxproj  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/XOPSupport.xcodeproj/Howard.mode1  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/XOPSupport.xcodeproj/Howard.pbxuser  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/XOPSupport.xcodeproj/main.pbxuser  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/XOPSupport.xcodeproj/project.pbxproj  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/build/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/build/._Debug  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/igor/XOPSupport/Xcode/build/._Release  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/libf2c.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/libfftw_f_i686.a  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/libfftw_f_x86_64.a  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/libpng.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/libpng64.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/zlib.lib  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/ext_lib/zlib64.lib  
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/
+   creating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/DIPAC2001_x_ray_interf.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/EPAC98_THP01G.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/NIMA2008_FEL_FRONTIERS_2007_sase_wavefronts.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/NIMA2011_PanAm_SRI2010_part_coh.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/PRL2011_e234801.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/SPIE2000_wavefr_calc.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/SPIE2002_4769_16.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/SPIE2011_part_coh.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/SRI2012_pres_srw.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/literature/srw_pubs/SRW_Help.pdf  
+  inflating: /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d/repository_struct.txt  
+rm -rf /Users/lsamoylv/WPG/build/tmp/SRW
+#mv -u /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d /Users/lsamoylv/WPG/build/tmp/SRW
+mv /Users/lsamoylv/WPG/build/tmp/SRW-80c89e0961965c9d77d6f2f623a4c3f2c2302a5d /Users/lsamoylv/WPG/build/tmp/SRW
+cp /Users/lsamoylv/WPG/build/lib/libfftw.a /Users/lsamoylv/WPG/build/tmp/SRW/ext_lib/
+cp /Users/lsamoylv/WPG/build/lib/librfftw.a /Users/lsamoylv/WPG/build/tmp/SRW/ext_lib/
+cd /Users/lsamoylv/WPG/build/tmp/SRW; make all;
+cd cpp/gcc; make -j8 lib
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/auxparse/auxparse.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genmath/gmfft.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genmath/gmfit.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genmath/gminterp.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genmath/gmmeth.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genmath/gmtrans.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srclcuti.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srcradint.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srctrjdt.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sremitpr.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srgsnbm.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srgtrjdt.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srisosrc.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srmagcnt.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srmagfld.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srmatsta.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptapt.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptcnt.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptdrf.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptel2.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptel3.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptelm.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptfoc.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptgrat.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptgtr.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sropthck.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptmat.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptpsh.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptshp.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptsmr.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptwgr.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptzp.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/sroptzps.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srpersto.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srpowden.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srprdint.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srprgind.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srpropme.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srptrjdt.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srradinc.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srradint.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srradmnp.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srradstr.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srremflp.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srsase.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srsend.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srstowig.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srsysuti.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srthckbm.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srthckbm2.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srtrjaux.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srtrjdat.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/core/srtrjdat3d.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/all_com.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/check.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/diagno.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/esource.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/field.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/incoherent.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/initrun.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/input.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/loadbeam.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/loadrad.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/magfield.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/main.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/math.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/mpi.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/output.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/partsim.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/pushp.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/rpos.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/scan.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/source.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/stepz.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/string.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/tdepend.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/timerec.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/ext/genesis/genesis_july08/track.c  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/lib/srerror.cpp  
+gcc -O3 -fPIC -I..//src/core -I..//src/lib -I..//src/ext/auxparse -I..//src/ext/genmath -D_GNU_SOURCE -D__USE_XOPEN2K8 -DFFTW_ENABLE_FLOAT -D_GM_WITHOUT_BASE -DSRWLIB_STATIC -DNO_TIMER -DANSI_DECLARATORS -DTRILIBRARY -DLINUX  -c ..//src/lib/srwlib.cpp  
+ar -cvq libsrw.a *.o
+q - all_com.o
+q - auxparse.o
+q - check.o
+q - diagno.o
+q - esource.o
+q - field.o
+q - gmfft.o
+q - gmfit.o
+q - gminterp.o
+q - gmmeth.o
+q - gmtrans.o
+q - incoherent.o
+q - initrun.o
+q - input.o
+q - loadbeam.o
+q - loadrad.o
+q - magfield.o
+q - main.o
+q - math.o
+q - mpi.o
+q - output.o
+q - partsim.o
+q - pushp.o
+q - rpos.o
+q - scan.o
+q - source.o
+q - srclcuti.o
+q - srcradint.o
+q - srctrjdt.o
+q - sremitpr.o
+q - srerror.o
+q - srgsnbm.o
+q - srgtrjdt.o
+q - srisosrc.o
+q - srmagcnt.o
+q - srmagfld.o
+q - srmatsta.o
+q - sroptapt.o
+q - sroptcnt.o
+q - sroptdrf.o
+q - sroptel2.o
+q - sroptel3.o
+q - sroptelm.o
+q - sroptfoc.o
+q - sroptgrat.o
+q - sroptgtr.o
+q - sropthck.o
+q - sroptmat.o
+q - sroptpsh.o
+q - sroptshp.o
+q - sroptsmr.o
+q - sroptwgr.o
+q - sroptzp.o
+q - sroptzps.o
+q - srpersto.o
+q - srpowden.o
+q - srprdint.o
+q - srprgind.o
+q - srpropme.o
+q - srptrjdt.o
+q - srradinc.o
+q - srradint.o
+q - srradmnp.o
+q - srradstr.o
+q - srremflp.o
+q - srsase.o
+q - srsend.o
+q - srstowig.o
+q - srsysuti.o
+q - srthckbm.o
+q - srthckbm2.o
+q - srtrjaux.o
+q - srtrjdat.o
+q - srtrjdat3d.o
+q - srwlib.o
+q - stepz.o
+q - string.o
+q - tdepend.o
+q - timerec.o
+q - track.o
+#cp libsrw.a ..//../ext_lib/
+rm -f *.o
+cd cpp/py; make python
+python setup.py build_ext --build-lib='../gcc'
+running build_ext
+building 'srwlpy' extension
+creating build
+creating build/temp.macosx-10.9-x86_64-2.7
+creating build/temp.macosx-10.9-x86_64-2.7/Users
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW/cpp
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW/cpp/src
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW/cpp/src/clients
+creating build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW/cpp/src/clients/python
+/usr/bin/clang -fno-strict-aliasing -fno-common -dynamic -pipe -Os -fwrapv -DNDEBUG -g -fwrapv -O3 -Wall -Wstrict-prototypes -DMAJOR_VERSION=1 -DMINOR_VERSION=0 -I/Users/lsamoylv/WPG/build/tmp/SRW/cpp/src/lib -I/opt/local/Library/Frameworks/Python.framework/Versions/2.7/include/python2.7 -c /Users/lsamoylv/WPG/build/tmp/SRW/cpp/src/clients/python/srwlpy.cpp -o build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW/cpp/src/clients/python/srwlpy.o
+/usr/bin/clang++ -bundle -undefined dynamic_lookup -L/opt/local/lib -Wl,-headerpad_max_install_names -L/opt/local/lib/db48 build/temp.macosx-10.9-x86_64-2.7/Users/lsamoylv/WPG/build/tmp/SRW/cpp/src/clients/python/srwlpy.o -L/Users/lsamoylv/WPG/build/tmp/SRW/cpp/gcc -L/Users/lsamoylv/WPG/build/tmp/SRW/ext_lib -lsrw -lm -lfftw -o ../gcc/srwlpy.so
+cp ../gcc/srwlpy.so ../../env/work/srw_python/
+rm -rf build
+cp /Users/lsamoylv/WPG/build/tmp/SRW/cpp/gcc/libsrw.a /Users/lsamoylv/WPG/build/lib
+cp /Users/lsamoylv/WPG/build/tmp/SRW/cpp/gcc/srwlpy.so /Users/lsamoylv/WPG/build/lib
+cp /Users/lsamoylv/WPG/build/tmp/SRW/cpp/gcc/srwlpy.so /Users/lsamoylv/WPG/build/tmp/SRW/env/work/srw_python
+cp build/lib/srwlpy.so wpg/
+cp build/tmp/SRW/env/work/srw_python/*.py wpg/
+cp -r build/tmp/SRW/env/work/srw_python/data_example_* wpg/
+cp build/tmp/SRW/cpp/src/lib/srwlib.h docs/
