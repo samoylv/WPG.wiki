@@ -6,4 +6,4 @@
 
 [3D focus - visualization](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/files_splitter.ipynb?create=1)
 
-[Day 1 gaussian focus - visualization](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/S1_SPB_day1_simple_with_SASE_HS.ipynb?create=1)
+[SPB/SFX day 1 gaussian focus - visualization](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/S1_SPB_day1_simple_with_SASE_HS.ipynb?create=1)
