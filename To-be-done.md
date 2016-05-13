@@ -8,6 +8,7 @@
 * [S1_SPB_day1_simple_with_SASE](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/S1_SPB_day1_simple_with_SASE.ipynb) - нужно пропопагировать около фокуса, но жрёт много памяти и процессора.
 * [S1_SPB_day1_simplified](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/S1_SPB_day1_simplified.ipynb) - вроде всё в порядке.
 * [S1_SPB_day1_v3](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/S1_SPB_day1_v3.ipynb) - Исходная версия скрипта.
+* Add FLASH beamline from email from May 3, 2016
 
 ## SASE visualisation notebook: 
 
