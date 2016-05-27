@@ -13,4 +13,3 @@
 ## SASE visualisation notebook: 
 
 * [hdf5_data_analysis](http://nbviewer.ipython.org/urls/github.com/samoylv/WPG/wiki/hdf5_data_analysis.ipynb) - добавить теоретический предел на графики. Сделать линии разными цветами.
-See last version [here](https://github.com/samoylv/WPG/wiki/hdf5_data_analysis_v9.html).
