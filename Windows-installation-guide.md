@@ -11,4 +11,4 @@
 
 1. Rename srwlpy2_x64.pyd to srwlpy.pyd
 
-1. Run ```ipython notebook --pylab=inline``` in ```WGP/samples```
+1. Run ```ipython notebook``` in ```WGP/samples```
