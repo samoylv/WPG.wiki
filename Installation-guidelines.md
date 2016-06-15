@@ -159,6 +159,6 @@ ipython notebook --pylab=inline
 Please download HDFVeiw tool from [[http://www.hdfgroup.org/hdf-java-html/hdfview/]]  
 
 # If you have SRW already installed
-Just copy all pyhon files `SRW-master/env/work/srw_python/*.py` and `srwlpy.so` in `wpg`
+Just copy  `srwlpy.so` in `wpg`
 folder
 
